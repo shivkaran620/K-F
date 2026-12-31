@@ -543,121 +543,141 @@
         <a href="tel:+917984274657"
             class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-gold-400 to-citrus-500 text-obsidian-950 shadow-[0_8px_25px_rgba(249,115,22,0.45)] flex items-center justify-center hover:scale-110 active:scale-95 transition"
             title="Call Now: +91 79842 74657">
-            <!-- Floating Quick Contact Button (WhatsApp Chat) -->
-            <div class="fixed bottom-20 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col gap-3">
-                <a href="https://wa.me/917984274657?text=Hi%20K%26F!%20I%20want%20to%20order%20from%20the%20Gym%20Special%20Diet%20Menu."
-                    target="_blank"
-                    class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-obsidian-950 shadow-[0_8px_25px_rgba(37,211,102,0.45)] flex items-center justify-center hover:scale-110 active:scale-95 transition"
-                    title="WhatsApp Chat">
-                    <i data-lucide="message-circle" class="w-6 h-6 sm:w-7 sm:h-7 stroke-[2.5]"></i>
-                </a>
-            </div>
+            <i data-lucide="phone-call" class="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.5]"></i>
+        </a>
+        <a href="https://wa.me/917984274657?text=Hi%20K%26F!%20I%20want%20to%20order%20from%20the%20Gym%20Special%20Diet%20Menu."
+            target="_blank"
+            class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-obsidian-950 shadow-[0_8px_25px_rgba(37,211,102,0.45)] flex items-center justify-center hover:scale-110 active:scale-95 transition"
+            title="WhatsApp Chat">
+            <i data-lucide="message-circle" class="w-6 h-6 sm:w-7 sm:h-7 stroke-[2.5]"></i>
+        </a>
+    </div>
 
-            <!-- Floating Bottom Cart Bar (Appears when cart has items) -->
-            <div id="floating-cart-bar" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-lg">
-                <button onclick="toggleCart(true)"
-                    class="w-full px-5 py-3.5 rounded-2xl bg-gradient-to-r from-neon-500 via-neon-400 to-gold-400 text-obsidian-950 shadow-[0_15px_40px_rgba(34,197,94,0.45)] flex items-center justify-between font-bold active:scale-[0.98] transition">
-                    <div class="flex items-center gap-3">
-                        <span id="bar-item-count"
-                            class="px-2.5 py-1 rounded-lg bg-obsidian-950 text-neon-400 text-xs font-extrabold">0
-                            items</span>
-                        <span class="font-display font-bold text-lg uppercase tracking-wide" id="bar-subtotal">₹0</span>
-                    </div>
-                    <span class="flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wider">
-                        View Cart <i data-lucide="chevron-right" class="w-4 h-4 stroke-[3]"></i>
-                    </span>
-                </button>
+    <!-- Floating Bottom Cart Bar (Appears when cart has items) -->
+    <div id="floating-cart-bar" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-lg">
+        <button onclick="toggleCart(true)"
+            class="w-full px-5 py-3.5 rounded-2xl bg-gradient-to-r from-neon-500 via-neon-400 to-gold-400 text-obsidian-950 shadow-[0_15px_40px_rgba(34,197,94,0.45)] flex items-center justify-between font-bold active:scale-[0.98] transition">
+            <div class="flex items-center gap-3">
+                <span id="bar-item-count"
+                    class="px-2.5 py-1 rounded-lg bg-obsidian-950 text-neon-400 text-xs font-extrabold">0
+                    items</span>
+                <span class="font-display font-bold text-lg uppercase tracking-wide" id="bar-subtotal">₹0</span>
             </div>
+            <span class="flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wider">
+                View Cart <i data-lucide="chevron-right" class="w-4 h-4 stroke-[3]"></i>
+            </span>
+        </button>
+    </div>
 
-            <!-- Slide-Over Cart Drawer -->
-            <div id="cart-backdrop" onclick="toggleCart(false)"
-                class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden"></div>
-            <aside id="cart-drawer"
-                class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-obsidian-900 border-l border-gold-400/25 z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col shadow-2xl">
-                <div class="px-6 py-5 border-b border-white/10 bg-obsidian-950/80 flex items-center justify-between">
-                    <div>
-                        <h3 class="font-display font-bold text-2xl uppercase tracking-wide text-white">Your Order</h3>
-                        <p id="cart-subtitle" class="text-xs text-neon-400 font-semibold">0 items added</p>
-                    </div>
-                    <button onclick="toggleCart(false)"
-                        class="w-9 h-9 rounded-full bg-obsidian-800 hover:bg-obsidian-700 text-slate-200 flex items-center justify-center transition">
-                        <i data-lucide="x" class="w-5 h-5"></i>
+    <!-- Slide-Over Cart Drawer -->
+    <div id="cart-backdrop" onclick="toggleCart(false)"
+        class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden"></div>
+    <aside id="cart-drawer"
+        class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-obsidian-900 border-l border-gold-400/25 z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col shadow-2xl">
+        <div class="px-6 py-5 border-b border-white/10 bg-obsidian-950/80 flex items-center justify-between">
+            <div>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wide text-white">Your Order</h3>
+                <p id="cart-subtitle" class="text-xs text-neon-400 font-semibold">0 items added</p>
+            </div>
+            <button onclick="toggleCart(false)"
+                class="w-9 h-9 rounded-full bg-obsidian-800 hover:bg-obsidian-700 text-slate-200 flex items-center justify-center transition">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+        </div>
+
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+        <div class="p-5 border-t border-white/10 bg-obsidian-950/90 space-y-4">
+            <!-- Delivery Location Input -->
+            <div class="space-y-2">
+                <div class="flex items-center justify-between">
+                    <label for="delivery-location"
+                        class="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-neon-400"></i>
+                        Delivery Location
+                    </label>
+                    <button type="button" id="gps-btn" onclick="detectLocation()"
+                        class="inline-flex items-center gap-1 text-[11px] font-bold text-gold-400 hover:text-gold-300 transition">
+                        <i data-lucide="locate-fixed" class="w-3.5 h-3.5"></i>
+                        <span>Use GPS</span>
                     </button>
                 </div>
-
-                <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
-
-                <div class="p-5 border-t border-white/10 bg-obsidian-950/90 space-y-4">
-                    <div class="flex items-center justify-between">
-                        <span class="text-sm font-semibold text-slate-300">Subtotal</span>
-                        <span id="cart-total-price" class="font-display font-bold text-3xl text-gold-400">₹0</span>
-                    </div>
-                    <button onclick="sendWhatsAppOrder()"
-                        class="w-full py-4 rounded-2xl bg-gradient-to-r from-neon-500 to-neon-400 hover:brightness-110 active:scale-[0.98] transition text-obsidian-950 font-display font-bold text-lg uppercase tracking-wider shadow-lg shadow-neon-500/25 flex items-center justify-center gap-2">
-                        <i data-lucide="message-circle" class="w-5 h-5 stroke-[2.5]"></i>
-                        <span>Send Order via WhatsApp</span>
-                    </button>
-                    <p class="text-center text-[11px] text-slate-400">Opens WhatsApp to <strong class="text-white">+91
-                            79842 74657</strong></p>
-                </div>
-            </aside>
-
-            <!-- Toast Notification -->
-            <div id="toast"
-                class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-obsidian-950 border border-neon-400 text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-2 whitespace-nowrap">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-neon-400"></i>
-                <span id="toast-msg">Notification</span>
+                <textarea id="delivery-location" rows="2"
+                    placeholder="Enter your gym / home address or tap 'Use GPS'..."
+                    class="w-full rounded-xl bg-obsidian-900 border border-neon-400/25 focus:border-neon-400 focus:outline-none px-3 py-2 text-xs sm:text-sm text-white placeholder:text-slate-500 resize-none transition"></textarea>
             </div>
 
-            <script>
-                // Exact K&F Menu Items & Prices
-                const menuData = [
-                    // Section 1: Pre & Post-Workout Sprouts
-                    { id: 's1', category: 'sprouts', name: 'Moong Sprouts', weight: '200g', benefit: 'Light & High Fiber', price: 60, emoji: '🟢' },
-                    { id: 's2', category: 'sprouts', name: 'Kala Chana', weight: '200g', benefit: 'Iron & Muscle Stamina', price: 60, emoji: '🟤' },
-                    { id: 's3', category: 'sprouts', name: 'Mixed Sprouts', weight: '250g', benefit: 'Muscle Recovery', price: 70, emoji: '🥣' },
-                    { id: 's4', category: 'sprouts', name: 'Sprouts Masala Chaat', weight: '250g', benefit: 'Tasty & High Protein', price: 80, emoji: '🥗' },
-                    { id: 's5', category: 'sprouts', name: 'Protein Sprouts Salad', weight: '300g', benefit: '50g Paneer + Veggies', price: 90, emoji: '🥙' },
+            <div class="flex items-center justify-between">
+                <span class="text-sm font-semibold text-slate-300">Subtotal</span>
+                <span id="cart-total-price" class="font-display font-bold text-3xl text-gold-400">₹0</span>
+            </div>
+            <button onclick="sendWhatsAppOrder()"
+                class="w-full py-4 rounded-2xl bg-gradient-to-r from-neon-500 to-neon-400 hover:brightness-110 active:scale-[0.98] transition text-obsidian-950 font-display font-bold text-lg uppercase tracking-wider shadow-lg shadow-neon-500/25 flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-5 h-5 stroke-[2.5]"></i>
+                <span>Send Order via WhatsApp</span>
+            </button>
+            <p class="text-center text-[11px] text-slate-400">Opens WhatsApp to <strong class="text-white">+91
+                    79842 74657</strong></p>
+        </div>
+    </aside>
 
-                    // Section 2: Natural Energy Fruits
-                    { id: 'f1', category: 'fruits', name: 'Banana Bowl', weight: '150g', benefit: 'Instant Energy', price: 30, emoji: '🍌' },
-                    { id: 'f2', category: 'fruits', name: 'Apple Bowl', weight: '200g', benefit: 'High Endurance', price: 50, emoji: '🍎' },
-                    { id: 'f3', category: 'fruits', name: 'Papaya Bowl', weight: '200g', benefit: 'Digestion & Fiber', price: 40, emoji: '🥭' },
-                    { id: 'f4', category: 'fruits', name: 'Watermelon Bowl', weight: '250g', benefit: 'Hydration & Pump', price: 40, emoji: '🍉' },
-                    { id: 'f5', category: 'fruits', name: 'Pomegranate Bowl', weight: '200g', benefit: 'Blood Flow Boost', price: 75, emoji: '🍒' },
-                    { id: 'f6', category: 'fruits', name: 'Fruit Bowl Mix', weight: '300g', benefit: 'Multi-Vitamin Fuel', price: 90, emoji: '🍊' },
+    <!-- Toast Notification -->
+    <div id="toast"
+        class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-obsidian-950 border border-neon-400 text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-2 whitespace-nowrap">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-neon-400"></i>
+        <span id="toast-msg">Notification</span>
+    </div>
 
-                    // Section 3: Gym Special Mix Combos & Fitness Boxes
-                    { id: 'c1', category: 'combos', name: 'Sprouts & Fruit Power Bowl', weight: '350g', benefit: 'High Protein + Carbs', price: 100, emoji: '⚡', ribbon: 'POPULAR' },
-                    { id: 'c2', category: 'combos', name: 'Chana Fruit Chaat', weight: '300g', benefit: 'Pre-Workout Fuel', price: 90, emoji: '🔥', ribbon: 'ENERGY BOOST' },
-                    { id: 'c3', category: 'combos', name: '4-Compartment Fitness Combo Box', weight: '425g', benefit: 'Ultimate Gym Meal', price: 120, emoji: '🍱', ribbon: 'BEST VALUE' },
-                ];
+    <script>
+        // Exact K&F Menu Items & Prices
+        const menuData = [
+            // Section 1: Pre & Post-Workout Sprouts
+            { id: 's1', category: 'sprouts', name: 'Moong Sprouts', weight: '200g', benefit: 'Light & High Fiber', price: 60, emoji: '🟢' },
+            { id: 's2', category: 'sprouts', name: 'Kala Chana', weight: '200g', benefit: 'Iron & Muscle Stamina', price: 60, emoji: '🟤' },
+            { id: 's3', category: 'sprouts', name: 'Mixed Sprouts', weight: '250g', benefit: 'Muscle Recovery', price: 70, emoji: '🥣' },
+            { id: 's4', category: 'sprouts', name: 'Sprouts Masala Chaat', weight: '250g', benefit: 'Tasty & High Protein', price: 80, emoji: '🥗' },
+            { id: 's5', category: 'sprouts', name: 'Protein Sprouts Salad', weight: '300g', benefit: '50g Paneer + Veggies', price: 90, emoji: '🥙' },
 
-                const sectionMeta = {
-                    sprouts: { title: 'Pre & Post-Workout Sprouts', tag: 'High Protein', color: 'neon', icon: 'dumbbell' },
-                    fruits: { title: 'Natural Energy Fruits', tag: 'Vitamins & Hydration', color: 'citrus', icon: 'zap' },
-                    combos: { title: 'Gym Special Mix Combos & Fitness Boxes', tag: 'Spotlight Meals', color: 'gold', icon: 'package' }
-                };
+            // Section 2: Natural Energy Fruits
+            { id: 'f1', category: 'fruits', name: 'Banana Bowl', weight: '150g', benefit: 'Instant Energy', price: 30, emoji: '🍌' },
+            { id: 'f2', category: 'fruits', name: 'Apple Bowl', weight: '200g', benefit: 'High Endurance', price: 50, emoji: '🍎' },
+            { id: 'f3', category: 'fruits', name: 'Papaya Bowl', weight: '200g', benefit: 'Digestion & Fiber', price: 40, emoji: '🥭' },
+            { id: 'f4', category: 'fruits', name: 'Watermelon Bowl', weight: '250g', benefit: 'Hydration & Pump', price: 40, emoji: '🍉' },
+            { id: 'f5', category: 'fruits', name: 'Pomegranate Bowl', weight: '200g', benefit: 'Blood Flow Boost', price: 75, emoji: '🍒' },
+            { id: 'f6', category: 'fruits', name: 'Fruit Bowl Mix', weight: '300g', benefit: 'Multi-Vitamin Fuel', price: 90, emoji: '🍊' },
 
-                let currentFilter = 'all';
-                let cart = {};
+            // Section 3: Gym Special Mix Combos & Fitness Boxes
+            { id: 'c1', category: 'combos', name: 'Sprouts & Fruit Power Bowl', weight: '350g', benefit: 'High Protein + Carbs', price: 100, emoji: '⚡', ribbon: 'POPULAR' },
+            { id: 'c2', category: 'combos', name: 'Chana Fruit Chaat', weight: '300g', benefit: 'Pre-Workout Fuel', price: 90, emoji: '🔥', ribbon: 'ENERGY BOOST' },
+            { id: 'c3', category: 'combos', name: '4-Compartment Fitness Combo Box', weight: '425g', benefit: 'Ultimate Gym Meal', price: 120, emoji: '🍱', ribbon: 'BEST VALUE' },
+        ];
 
-                function renderMenu() {
-                    const container = document.getElementById('menu-container');
-                    const cats = currentFilter === 'all' ? ['sprouts', 'fruits', 'combos'] : [currentFilter];
+        const sectionMeta = {
+            sprouts: { title: 'Pre & Post-Workout Sprouts', tag: 'High Protein', color: 'neon', icon: 'dumbbell' },
+            fruits: { title: 'Natural Energy Fruits', tag: 'Vitamins & Hydration', color: 'citrus', icon: 'zap' },
+            combos: { title: 'Gym Special Mix Combos & Fitness Boxes', tag: 'Spotlight Meals', color: 'gold', icon: 'package' }
+        };
 
-                    container.innerHTML = cats.map(catKey => {
-                        const meta = sectionMeta[catKey];
-                        const items = menuData.filter(i => i.category === catKey);
-                        const isCombo = catKey === 'combos';
+        let currentFilter = 'all';
+        let cart = {};
+        let gpsMapLink = '';
 
-                        const headerAccent = meta.color === 'citrus'
-                            ? 'text-citrus-400 border-citrus-500/30 bg-citrus-500/10'
-                            : meta.color === 'gold'
-                                ? 'text-gold-400 border-gold-400/30 bg-gold-500/10'
-                                : 'text-neon-400 border-neon-400/30 bg-neon-500/10';
+        function renderMenu() {
+            const container = document.getElementById('menu-container');
+            const cats = currentFilter === 'all' ? ['sprouts', 'fruits', 'combos'] : [currentFilter];
 
-                        return `
+            container.innerHTML = cats.map(catKey => {
+                const meta = sectionMeta[catKey];
+                const items = menuData.filter(i => i.category === catKey);
+                const isCombo = catKey === 'combos';
+
+                const headerAccent = meta.color === 'citrus'
+                    ? 'text-citrus-400 border-citrus-500/30 bg-citrus-500/10'
+                    : meta.color === 'gold'
+                        ? 'text-gold-400 border-gold-400/30 bg-gold-500/10'
+                        : 'text-neon-400 border-neon-400/30 bg-neon-500/10';
+
+                return `
                     <div id="${catKey}" class="space-y-6">
                         <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-white/10">
                             <div class="flex items-center gap-3">
@@ -674,43 +694,43 @@
                         </div>
                     </div>
                 `;
-                    }).join('');
+            }).join('');
 
-                    lucide.createIcons();
-                    bindTiltEffects();
-                }
+            lucide.createIcons();
+            bindTiltEffects();
+        }
 
-                function cardTemplate(item, isCombo) {
-                    const qty = cart[item.id] || 0;
-                    const ringColor = item.category === 'fruits'
-                        ? 'border-citrus-500/40 shadow-[0_0_25px_rgba(249,115,22,0.18)]'
-                        : item.category === 'combos'
-                            ? 'border-gold-400/50 shadow-[0_0_30px_rgba(250,204,21,0.22)]'
-                            : 'border-neon-400/40 shadow-[0_0_25px_rgba(34,197,94,0.18)]';
+        function cardTemplate(item, isCombo) {
+            const qty = cart[item.id] || 0;
+            const ringColor = item.category === 'fruits'
+                ? 'border-citrus-500/40 shadow-[0_0_25px_rgba(249,115,22,0.18)]'
+                : item.category === 'combos'
+                    ? 'border-gold-400/50 shadow-[0_0_30px_rgba(250,204,21,0.22)]'
+                    : 'border-neon-400/40 shadow-[0_0_25px_rgba(34,197,94,0.18)]';
 
-                    const priceColor = item.category === 'fruits'
-                        ? 'bg-citrus-500 text-obsidian-950'
-                        : item.category === 'combos'
-                            ? 'bg-gradient-to-r from-gold-400 to-citrus-500 text-obsidian-950'
-                            : 'bg-neon-400 text-obsidian-950';
+            const priceColor = item.category === 'fruits'
+                ? 'bg-citrus-500 text-obsidian-950'
+                : item.category === 'combos'
+                    ? 'bg-gradient-to-r from-gold-400 to-citrus-500 text-obsidian-950'
+                    : 'bg-neon-400 text-obsidian-950';
 
-                    const hoverBorder = item.category === 'fruits'
-                        ? 'hover:border-citrus-400/70'
-                        : item.category === 'combos'
-                            ? 'hover:border-gold-400/90'
-                            : 'hover:border-neon-400/70';
+            const hoverBorder = item.category === 'fruits'
+                ? 'hover:border-citrus-400/70'
+                : item.category === 'combos'
+                    ? 'hover:border-gold-400/90'
+                    : 'hover:border-neon-400/70';
 
-                    const actionControl = qty === 0
-                        ? `<button onclick="addToCart('${item.id}')" class="w-full py-2.5 px-4 rounded-xl bg-obsidian-950/90 hover:bg-neon-400 border border-neon-400/40 text-neon-400 hover:text-obsidian-950 font-bold text-sm uppercase tracking-wider active:scale-95 transition flex items-center justify-center gap-1.5">
+            const actionControl = qty === 0
+                ? `<button onclick="addToCart('${item.id}')" class="w-full py-2.5 px-4 rounded-xl bg-obsidian-950/90 hover:bg-neon-400 border border-neon-400/40 text-neon-400 hover:text-obsidian-950 font-bold text-sm uppercase tracking-wider active:scale-95 transition flex items-center justify-center gap-1.5">
                         <i data-lucide="plus" class="w-4 h-4 stroke-[3]"></i> Add
                    </button>`
-                        : `<div class="w-full flex items-center justify-between bg-obsidian-950 rounded-xl p-1 border border-gold-400/50">
+                : `<div class="w-full flex items-center justify-between bg-obsidian-950 rounded-xl p-1 border border-gold-400/50">
                         <button onclick="changeQty('${item.id}', -1)" class="w-9 h-8 rounded-lg bg-obsidian-800 hover:bg-citrus-500 hover:text-obsidian-950 text-white font-black transition flex items-center justify-center">-</button>
                         <span class="font-display font-bold text-base text-gold-400">${qty} in cart</span>
                         <button onclick="changeQty('${item.id}', 1)" class="w-9 h-8 rounded-lg bg-obsidian-800 hover:bg-neon-400 hover:text-obsidian-950 text-white font-black transition flex items-center justify-center">+</button>
                    </div>`;
 
-                    return `
+            return `
                 <article class="tilt-card relative rounded-3xl glass ${isCombo ? 'p-6 border-gold-400/30' : 'p-5'} ${hoverBorder} flex flex-col justify-between overflow-hidden group">
                     <div class="tilt-glare"></div>
 
@@ -738,101 +758,101 @@
                     <div class="tilt-inner">${actionControl}</div>
                 </article>
             `;
-                }
+        }
 
-                function setFilter(cat) {
-                    currentFilter = cat;
-                    document.querySelectorAll('.filter-pill').forEach(btn => {
-                        btn.classList.toggle('active', btn.dataset.tab === cat);
-                    });
-                    renderMenu();
-                }
+        function setFilter(cat) {
+            currentFilter = cat;
+            document.querySelectorAll('.filter-pill').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.tab === cat);
+            });
+            renderMenu();
+        }
 
-                function bindTiltEffects() {
-                    document.querySelectorAll('.tilt-card').forEach(card => {
-                        const glare = card.querySelector('.tilt-glare');
-                        card.addEventListener('mousemove', (e) => {
-                            const rect = card.getBoundingClientRect();
-                            const x = e.clientX - rect.left;
-                            const y = e.clientY - rect.top;
-                            const cx = rect.width / 2;
-                            const cy = rect.height / 2;
-                            const rx = ((y - cy) / cy) * -9;
-                            const ry = ((x - cx) / cx) * 9;
-                            card.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(1.02, 1.02, 1.02)`;
-                            if (glare) {
-                                glare.style.background = `radial-gradient(circle at ${(x / rect.width) * 100}% ${(y / rect.height) * 100}%, rgba(250, 204, 21, 0.2), transparent 60%)`;
-                            }
-                        });
-                        card.addEventListener('mouseleave', () => {
-                            card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1,1,1)';
-                        });
-                    });
-                }
-
-                function addToCart(id) {
-                    const item = menuData.find(i => i.id === id);
-                    cart[id] = (cart[id] || 0) + 1;
-                    updateCartUI();
-                    renderMenu();
-                    showToast(`${item.name} added!`);
-                }
-
-                function changeQty(id, delta) {
-                    if (!cart[id]) return;
-                    cart[id] += delta;
-                    if (cart[id] <= 0) delete cart[id];
-                    updateCartUI();
-                    renderMenu();
-                }
-
-                function removeItem(id) {
-                    delete cart[id];
-                    updateCartUI();
-                    renderMenu();
-                }
-
-                function updateCartUI() {
-                    const keys = Object.keys(cart);
-                    const totalItems = Object.values(cart).reduce((a, b) => a + b, 0);
-                    let totalPrice = 0;
-
-                    keys.forEach(id => {
-                        const item = menuData.find(i => i.id === id);
-                        totalPrice += item.price * cart[id];
-                    });
-
-                    document.getElementById('nav-cart-count').textContent = totalItems;
-                    document.getElementById('cart-subtitle').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'} added`;
-                    document.getElementById('cart-total-price').textContent = `₹${totalPrice}`;
-
-                    const bar = document.getElementById('floating-cart-bar');
-                    if (totalItems > 0) {
-                        bar.classList.remove('hidden');
-                        document.getElementById('bar-item-count').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'}`;
-                        document.getElementById('bar-subtotal').textContent = `₹${totalPrice}`;
-                    } else {
-                        bar.classList.add('hidden');
+        function bindTiltEffects() {
+            document.querySelectorAll('.tilt-card').forEach(card => {
+                const glare = card.querySelector('.tilt-glare');
+                card.addEventListener('mousemove', (e) => {
+                    const rect = card.getBoundingClientRect();
+                    const x = e.clientX - rect.left;
+                    const y = e.clientY - rect.top;
+                    const cx = rect.width / 2;
+                    const cy = rect.height / 2;
+                    const rx = ((y - cy) / cy) * -9;
+                    const ry = ((x - cx) / cx) * 9;
+                    card.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(1.02, 1.02, 1.02)`;
+                    if (glare) {
+                        glare.style.background = `radial-gradient(circle at ${(x / rect.width) * 100}% ${(y / rect.height) * 100}%, rgba(250, 204, 21, 0.2), transparent 60%)`;
                     }
+                });
+                card.addEventListener('mouseleave', () => {
+                    card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1,1,1)';
+                });
+            });
+        }
 
-                    const container = document.getElementById('cart-items-container');
-                    if (keys.length === 0) {
-                        container.innerHTML = `
+        function addToCart(id) {
+            const item = menuData.find(i => i.id === id);
+            cart[id] = (cart[id] || 0) + 1;
+            updateCartUI();
+            renderMenu();
+            showToast(`${item.name} added!`);
+        }
+
+        function changeQty(id, delta) {
+            if (!cart[id]) return;
+            cart[id] += delta;
+            if (cart[id] <= 0) delete cart[id];
+            updateCartUI();
+            renderMenu();
+        }
+
+        function removeItem(id) {
+            delete cart[id];
+            updateCartUI();
+            renderMenu();
+        }
+
+        function updateCartUI() {
+            const keys = Object.keys(cart);
+            const totalItems = Object.values(cart).reduce((a, b) => a + b, 0);
+            let totalPrice = 0;
+
+            keys.forEach(id => {
+                const item = menuData.find(i => i.id === id);
+                totalPrice += item.price * cart[id];
+            });
+
+            document.getElementById('nav-cart-count').textContent = totalItems;
+            document.getElementById('cart-subtitle').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'} added`;
+            document.getElementById('cart-total-price').textContent = `₹${totalPrice}`;
+
+            const bar = document.getElementById('floating-cart-bar');
+            if (totalItems > 0) {
+                bar.classList.remove('hidden');
+                document.getElementById('bar-item-count').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'}`;
+                document.getElementById('bar-subtotal').textContent = `₹${totalPrice}`;
+            } else {
+                bar.classList.add('hidden');
+            }
+
+            const container = document.getElementById('cart-items-container');
+            if (keys.length === 0) {
+                container.innerHTML = `
                     <div class="h-full flex flex-col items-center justify-center text-center py-16">
                         <i data-lucide="shopping-bag" class="w-12 h-12 text-slate-600 mb-3"></i>
                         <p class="font-display font-bold text-xl text-white">Cart is Empty</p>
                         <p class="text-xs text-slate-400 mt-1">Add fresh sprouts, fruits, or gym combos!</p>
                     </div>
                 `;
-                        lucide.createIcons();
-                        return;
-                    }
+                lucide.createIcons();
+                return;
+            }
 
-                    container.innerHTML = keys.map(id => {
-                        const item = menuData.find(i => i.id === id);
-                        const qty = cart[id];
-                        const sub = item.price * qty;
-                        return `
+            container.innerHTML = keys.map(id => {
+                const item = menuData.find(i => i.id === id);
+                const qty = cart[id];
+                const sub = item.price * qty;
+                return `
                     <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-obsidian-950/80 border border-white/10">
                         <div class="flex items-center gap-3 min-w-0">
                             <span class="w-11 h-11 rounded-xl bg-obsidian-800 flex items-center justify-center text-2xl shrink-0">${item.emoji}</span>
@@ -851,126 +871,175 @@
                         </div>
                     </div>
                 `;
-                    }).join('');
-                    lucide.createIcons();
-                }
+            }).join('');
+            lucide.createIcons();
+        }
 
-                function toggleCart(open) {
-                    document.getElementById('cart-backdrop').classList.toggle('hidden', !open);
-                    document.getElementById('cart-drawer').classList.toggle('translate-x-full', !open);
-                }
+        function toggleCart(open) {
+            document.getElementById('cart-backdrop').classList.toggle('hidden', !open);
+            document.getElementById('cart-drawer').classList.toggle('translate-x-full', !open);
+        }
 
-                function sendWhatsAppOrder() {
-                    const keys = Object.keys(cart);
-                    if (!keys.length) { showToast('Add items to your cart first!'); return; }
-                    let msg = `Hello *K&F — Gym Special Diet Menu*! 💪\nHere is my order:\n\n`;
-                    let total = 0;
-                    keys.forEach(id => {
-                        const item = menuData.find(i => i.id === id);
-                        const qty = cart[id];
-                        const sub = item.price * qty;
-                        total += sub;
-                        msg += `• ${item.name} (${item.weight}) × ${qty} = ₹${sub}\n`;
-                    });
-                    msg += `\n*Total Amount: ₹${total}*\nPlease confirm availability & delivery time.`;
-                    window.open(`https://wa.me/917984274657?text=${encodeURIComponent(msg)}`, '_blank');
-                }
+        function detectLocation() {
+            const btn = document.getElementById('gps-btn');
+            const input = document.getElementById('delivery-location');
 
-                function copyPhone(num) {
-                    const temp = document.createElement('textarea');
-                    temp.value = num;
-                    document.body.appendChild(temp);
-                    temp.select();
-                    document.execCommand('copy');
-                    document.body.removeChild(temp);
-                    showToast(`Copied: ${num}`);
-                }
+            if (!navigator.geolocation) {
+                showToast('GPS not supported on this device');
+                return;
+            }
 
-                let toastTimer;
-                function showToast(msg) {
-                    const t = document.getElementById('toast');
-                    document.getElementById('toast-msg').textContent = msg;
-                    t.classList.remove('hidden');
-                    t.classList.add('toast-active');
-                    clearTimeout(toastTimer);
-                    toastTimer = setTimeout(() => {
-                        t.classList.add('hidden');
-                        t.classList.remove('toast-active');
-                    }, 2200);
-                }
+            const originalHTML = btn.innerHTML;
+            btn.disabled = true;
+            btn.innerHTML = '<span>Locating...</span>';
 
-                // Three.js Interactive 3D Particles
-                function initThree() {
-                    const canvas = document.getElementById('bg-canvas');
-                    const scene = new THREE.Scene();
-                    const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
-                    camera.position.z = 26;
+            navigator.geolocation.getCurrentPosition(
+                (pos) => {
+                    const lat = pos.coords.latitude.toFixed(6);
+                    const lng = pos.coords.longitude.toFixed(6);
+                    gpsMapLink = `https://www.google.com/maps?q=${lat},${lng}`;
 
-                    const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
-                    renderer.setSize(window.innerWidth, window.innerHeight);
-                    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-
-                    const palette = [0x22c55e, 0x4ade80, 0xfacc15, 0xf97316];
-                    const geos = [
-                        new THREE.OctahedronGeometry(0.75, 0),
-                        new THREE.TorusGeometry(0.55, 0.18, 8, 18),
-                        new THREE.IcosahedronGeometry(0.65, 0),
-                        new THREE.TetrahedronGeometry(0.7, 0)
-                    ];
-                    const items = [];
-
-                    for (let i = 0; i < 32; i++) {
-                        const mesh = new THREE.Mesh(
-                            geos[i % geos.length],
-                            new THREE.MeshBasicMaterial({ color: palette[i % palette.length], wireframe: true, transparent: true, opacity: 0.24 })
-                        );
-                        mesh.position.set((Math.random() - 0.5) * 56, (Math.random() - 0.5) * 44, (Math.random() - 0.5) * 28 - 4);
-                        mesh.userData = {
-                            rx: (Math.random() - 0.5) * 0.014,
-                            ry: (Math.random() - 0.5) * 0.014,
-                            speed: 0.4 + Math.random() * 0.9,
-                            baseY: mesh.position.y
-                        };
-                        scene.add(mesh);
-                        items.push(mesh);
+                    if (!input.value.trim()) {
+                        input.value = `Live GPS Pin: ${lat}, ${lng}`;
                     }
-
-                    let mx = 0, my = 0;
-                    document.addEventListener('mousemove', e => {
-                        mx = (e.clientX / window.innerWidth - 0.5) * 2;
-                        my = (e.clientY / window.innerHeight - 0.5) * 2;
-                    });
-
-                    window.addEventListener('resize', () => {
-                        camera.aspect = window.innerWidth / window.innerHeight;
-                        camera.updateProjectionMatrix();
-                        renderer.setSize(window.innerWidth, window.innerHeight);
-                    });
-
-                    const clock = new THREE.Clock();
-                    function loop() {
-                        requestAnimationFrame(loop);
-                        const t = clock.getElapsedTime();
-                        camera.position.x += (mx * 2.8 - camera.position.x) * 0.03;
-                        camera.position.y += (-my * 2.8 - camera.position.y) * 0.03;
-                        camera.lookAt(scene.position);
-                        items.forEach((m, i) => {
-                            m.rotation.x += m.userData.rx;
-                            m.rotation.y += m.userData.ry;
-                            m.position.y = m.userData.baseY + Math.sin(t * m.userData.speed + i) * 1.15;
-                        });
-                        renderer.render(scene, camera);
-                    }
-                    loop();
-                }
-
-                window.onload = () => {
-                    renderMenu();
-                    updateCartUI();
+                    showToast('Location added!');
+                    btn.disabled = false;
+                    btn.innerHTML = originalHTML;
                     lucide.createIcons();
-                    initThree();
+                },
+                () => {
+                    showToast('Could not get location. Type address manually.');
+                    btn.disabled = false;
+                    btn.innerHTML = originalHTML;
+                    lucide.createIcons();
+                },
+                { enableHighAccuracy: true, timeout: 10000 }
+            );
+        }
+
+        function sendWhatsAppOrder() {
+            const keys = Object.keys(cart);
+            if (!keys.length) { showToast('Add items to your cart first!'); return; }
+
+            const locationInput = document.getElementById('delivery-location').value.trim();
+            let msg = `Hello *K&F — Gym Special Diet Menu*! 💪\nHere is my order:\n\n`;
+            let total = 0;
+
+            keys.forEach(id => {
+                const item = menuData.find(i => i.id === id);
+                const qty = cart[id];
+                const sub = item.price * qty;
+                total += sub;
+                msg += `• ${item.name} (${item.weight}) × ${qty} = ₹${sub}\n`;
+            });
+
+            msg += `\n*Total Amount: ₹${total}*`;
+
+            if (locationInput || gpsMapLink) {
+                msg += `\n\n*Delivery Location:*`;
+                if (locationInput) msg += `\n${locationInput}`;
+                if (gpsMapLink) msg += `\nMap Link: ${gpsMapLink}`;
+            }
+
+            msg += `\n\nPlease confirm availability & delivery time.`;
+            window.open(`https://wa.me/917984274657?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        function copyPhone(num) {
+            const temp = document.createElement('textarea');
+            temp.value = num;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast(`Copied: ${num}`);
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            document.getElementById('toast-msg').textContent = msg;
+            t.classList.remove('hidden');
+            t.classList.add('toast-active');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                t.classList.add('hidden');
+                t.classList.remove('toast-active');
+            }, 2200);
+        }
+
+        // Three.js Interactive 3D Particles
+        function initThree() {
+            const canvas = document.getElementById('bg-canvas');
+            const scene = new THREE.Scene();
+            const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.z = 26;
+
+            const renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+
+            const palette = [0x22c55e, 0x4ade80, 0xfacc15, 0xf97316];
+            const geos = [
+                new THREE.OctahedronGeometry(0.75, 0),
+                new THREE.TorusGeometry(0.55, 0.18, 8, 18),
+                new THREE.IcosahedronGeometry(0.65, 0),
+                new THREE.TetrahedronGeometry(0.7, 0)
+            ];
+            const items = [];
+
+            for (let i = 0; i < 32; i++) {
+                const mesh = new THREE.Mesh(
+                    geos[i % geos.length],
+                    new THREE.MeshBasicMaterial({ color: palette[i % palette.length], wireframe: true, transparent: true, opacity: 0.24 })
+                );
+                mesh.position.set((Math.random() - 0.5) * 56, (Math.random() - 0.5) * 44, (Math.random() - 0.5) * 28 - 4);
+                mesh.userData = {
+                    rx: (Math.random() - 0.5) * 0.014,
+                    ry: (Math.random() - 0.5) * 0.014,
+                    speed: 0.4 + Math.random() * 0.9,
+                    baseY: mesh.position.y
                 };
-            </script>
+                scene.add(mesh);
+                items.push(mesh);
+            }
+
+            let mx = 0, my = 0;
+            document.addEventListener('mousemove', e => {
+                mx = (e.clientX / window.innerWidth - 0.5) * 2;
+                my = (e.clientY / window.innerHeight - 0.5) * 2;
+            });
+
+            window.addEventListener('resize', () => {
+                camera.aspect = window.innerWidth / window.innerHeight;
+                camera.updateProjectionMatrix();
+                renderer.setSize(window.innerWidth, window.innerHeight);
+            });
+
+            const clock = new THREE.Clock();
+            function loop() {
+                requestAnimationFrame(loop);
+                const t = clock.getElapsedTime();
+                camera.position.x += (mx * 2.8 - camera.position.x) * 0.03;
+                camera.position.y += (-my * 2.8 - camera.position.y) * 0.03;
+                camera.lookAt(scene.position);
+                items.forEach((m, i) => {
+                    m.rotation.x += m.userData.rx;
+                    m.rotation.y += m.userData.ry;
+                    m.position.y = m.userData.baseY + Math.sin(t * m.userData.speed + i) * 1.15;
+                });
+                renderer.render(scene, camera);
+            }
+            loop();
+        }
+
+        window.onload = () => {
+            renderMenu();
+            updateCartUI();
+            lucide.createIcons();
+            initThree();
+        };
+    </script>
 </body>
 
 </html>
