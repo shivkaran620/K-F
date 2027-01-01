@@ -88,9 +88,7 @@
             border: 1px solid rgba(15, 23, 42, 0.08);
         }
 
-        .perspective-1200 {
-            perspective: 1200px;
-        }
+        .perspective-1200 { perspective: 1200px; }
 
         .tilt-card {
             transform-style: preserve-3d;
@@ -98,9 +96,7 @@
             will-change: transform;
         }
 
-        .tilt-inner {
-            transform: translateZ(28px);
-        }
+        .tilt-inner { transform: translateZ(28px); }
 
         .tilt-glare {
             position: absolute;
@@ -111,20 +107,11 @@
             transition: opacity 0.25s ease;
         }
 
-        .tilt-card:hover .tilt-glare {
-            opacity: 1;
-        }
+        .tilt-card:hover .tilt-glare { opacity: 1; }
 
         @keyframes floatEmblem {
-
-            0%,
-            100% {
-                transform: translateY(0px) rotateY(-10deg) rotateX(6deg);
-            }
-
-            50% {
-                transform: translateY(-18px) rotateY(10deg) rotateX(-5deg);
-            }
+            0%, 100% { transform: translateY(0px) rotateY(-10deg) rotateX(6deg); }
+            50% { transform: translateY(-18px) rotateY(10deg) rotateX(-5deg); }
         }
 
         .hero-emblem-3d {
@@ -133,31 +120,15 @@
         }
 
         @keyframes pulseOrb {
-
-            0%,
-            100% {
-                opacity: 0.35;
-                transform: scale(1);
-            }
-
-            50% {
-                opacity: 0.65;
-                transform: scale(1.08);
-            }
+            0%, 100% { opacity: 0.35; transform: scale(1); }
+            50% { opacity: 0.65; transform: scale(1.08); }
         }
 
-        .animate-orb {
-            animation: pulseOrb 5s ease-in-out infinite;
-        }
+        .animate-orb { animation: pulseOrb 5s ease-in-out infinite; }
 
         @keyframes marquee {
-            0% {
-                transform: translateX(0%);
-            }
-
-            100% {
-                transform: translateX(-50%);
-            }
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
         }
 
         .marquee-track {
@@ -166,9 +137,7 @@
             animation: marquee 26s linear infinite;
         }
 
-        .marquee-track:hover {
-            animation-play-state: paused;
-        }
+        .marquee-track:hover { animation-play-state: paused; }
 
         .filter-pill.active {
             background: linear-gradient(135deg, #facc15 0%, #f97316 100%);
@@ -177,38 +146,17 @@
             box-shadow: 0 8px 22px rgba(249, 115, 22, 0.28);
         }
 
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #86efac;
-            border-radius: 9999px;
-        }
-
-        ::-webkit-scrollbar-thumb:hover {
-            background: #16a34a;
-        }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: #86efac; border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: #16a34a; }
 
         @keyframes toastIn {
-            from {
-                opacity: 0;
-                transform: translate(-50%, 18px) scale(0.95);
-            }
-
-            to {
-                opacity: 1;
-                transform: translate(-50%, 0) scale(1);
-            }
+            from { opacity: 0; transform: translate(-50%, 18px) scale(0.95); }
+            to { opacity: 1; transform: translate(-50%, 0) scale(1); }
         }
 
-        .toast-active {
-            animation: toastIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
+        .toast-active { animation: toastIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
     </style>
 </head>
 
@@ -218,9 +166,7 @@
     <div class="grain-overlay"></div>
 
     <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        <div
-            class="absolute -top-44 -left-44 w-[520px] h-[520px] rounded-full bg-emerald-300/30 blur-[140px] animate-orb">
-        </div>
+        <div class="absolute -top-44 -left-44 w-[520px] h-[520px] rounded-full bg-emerald-300/30 blur-[140px] animate-orb"></div>
         <div class="absolute top-1/4 -right-40 w-[460px] h-[460px] rounded-full bg-orange-200/40 blur-[140px]"></div>
         <div class="absolute bottom-10 left-1/3 w-[520px] h-[420px] rounded-full bg-amber-200/35 blur-[150px]"></div>
     </div>
@@ -229,16 +175,14 @@
     <header class="sticky top-0 z-40 glass-strong border-b border-slate-200/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
             <a href="#" class="flex items-center gap-3 group">
-                <div
-                    class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full overflow-hidden ring-2 ring-emerald-500/30 shadow-md group-hover:scale-105 transition-transform bg-emerald-950">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full overflow-hidden ring-2 ring-emerald-500/30 shadow-md group-hover:scale-105 transition-transform bg-emerald-950">
                     <img src="assets/kf-logo.png" alt="K&F logo" class="w-full h-full object-contain">
                 </div>
                 <div>
                     <span class="font-display font-bold text-xl tracking-wider text-slate-900 block leading-none">
                         K&F <span class="text-emerald-600">FUEL</span>
                     </span>
-                    <span class="text-[10px] font-bold text-amber-600 tracking-[0.18em] uppercase">Gym Special Diet
-                        Menu</span>
+                    <span class="text-[10px] font-bold text-amber-600 tracking-[0.18em] uppercase">Gym Special Diet Menu</span>
                 </div>
             </a>
 
@@ -262,22 +206,18 @@
     <main class="relative z-10">
 
         <!-- Full-Viewport Cinematic 3D Hero -->
-        <section
-            class="relative min-h-[calc(100vh-5rem)] flex items-center py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <section class="relative min-h-[calc(100vh-5rem)] flex items-center py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
             <div class="w-full grid lg:grid-cols-12 gap-12 items-center">
 
                 <div class="lg:col-span-7 text-center lg:text-left space-y-6">
-                    <div
-                        class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass border border-emerald-500/30 text-emerald-700 text-xs sm:text-sm font-bold tracking-wider uppercase">
+                    <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass border border-emerald-500/30 text-emerald-700 text-xs sm:text-sm font-bold tracking-wider uppercase">
                         <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
                         <span>Eat Healthy • Stay Fit • Be Strong</span>
                     </div>
 
-                    <h1
-                        class="font-display font-bold text-5xl sm:text-7xl xl:text-[5.5rem] uppercase tracking-tight leading-[0.95] text-slate-900">
+                    <h1 class="font-display font-bold text-5xl sm:text-7xl xl:text-[5.5rem] uppercase tracking-tight leading-[0.95] text-slate-900">
                         Fuel Your Gains.<br>
-                        <span
-                            class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-amber-500 to-orange-500">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-amber-500 to-orange-500">
                             Fresh Daily.
                         </span>
                     </h1>
@@ -304,23 +244,19 @@
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 max-w-2xl mx-auto lg:mx-0">
                         <div class="glass rounded-2xl px-3 py-3 text-center">
                             <i data-lucide="dumbbell" class="w-4 h-4 text-emerald-600 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">High
-                                Protein</span>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">High Protein</span>
                         </div>
                         <div class="glass rounded-2xl px-3 py-3 text-center">
                             <i data-lucide="leaf" class="w-4 h-4 text-amber-600 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">100%
-                                Fresh</span>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">100% Fresh</span>
                         </div>
                         <div class="glass rounded-2xl px-3 py-3 text-center">
                             <i data-lucide="truck" class="w-4 h-4 text-orange-600 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">Free ≤ 3
-                                km</span>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">Free ≤ 3 km</span>
                         </div>
                         <div class="glass rounded-2xl px-3 py-3 text-center">
                             <i data-lucide="award" class="w-4 h-4 text-emerald-600 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">Gym
-                                Special</span>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">Gym Special</span>
                         </div>
                     </div>
                 </div>
@@ -328,21 +264,12 @@
                 <!-- Right Centerpiece Rotating 3D K&F Emblem -->
                 <div class="lg:col-span-5 flex justify-center perspective-1200">
                     <div class="relative w-72 h-72 sm:w-[400px] sm:h-[400px] flex items-center justify-center">
-                        <div
-                            class="absolute inset-0 rounded-full border border-dashed border-amber-500/40 animate-[spin_26s_linear_infinite]">
-                        </div>
-                        <div
-                            class="absolute inset-6 rounded-full border-2 border-emerald-500/30 animate-[spin_18s_linear_infinite_reverse]">
-                        </div>
-                        <div
-                            class="absolute inset-12 rounded-full border border-orange-400/35 animate-[spin_14s_linear_infinite]">
-                        </div>
-                        <div
-                            class="absolute w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-tr from-emerald-300/40 via-amber-200/35 to-orange-300/35 blur-3xl animate-orb">
-                        </div>
+                        <div class="absolute inset-0 rounded-full border border-dashed border-amber-500/40 animate-[spin_26s_linear_infinite]"></div>
+                        <div class="absolute inset-6 rounded-full border-2 border-emerald-500/30 animate-[spin_18s_linear_infinite_reverse]"></div>
+                        <div class="absolute inset-12 rounded-full border border-orange-400/35 animate-[spin_14s_linear_infinite]"></div>
+                        <div class="absolute w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-tr from-emerald-300/40 via-amber-200/35 to-orange-300/35 blur-3xl animate-orb"></div>
 
-                        <div
-                            class="hero-emblem-3d relative w-72 h-72 sm:w-[420px] sm:h-[420px] flex items-center justify-center select-none">
+                        <div class="hero-emblem-3d relative w-72 h-72 sm:w-[420px] sm:h-[420px] flex items-center justify-center select-none">
                             <img src="assets/white_logo.png" alt="K&F — fresh, healthy gym diet brand logo"
                                 class="relative z-10 w-full h-full object-contain rounded-full bg-emerald-950 p-4 drop-shadow-[0_24px_45px_rgba(15,23,42,0.28)]">
                             <div class="absolute -bottom-1 -right-2 sm:-right-5 px-4 py-2 rounded-xl bg-gradient-to-r from-orange-500 to-amber-400 text-slate-950 font-display font-bold text-sm uppercase tracking-wider shadow-xl border-2 border-white"
@@ -361,49 +288,37 @@
 
         <!-- Infinite Marquee Ticker -->
         <div class="relative border-y border-emerald-500/20 bg-emerald-50/90 py-3.5 overflow-hidden select-none">
-            <div
-                class="marquee-track font-display font-semibold text-sm sm:text-base tracking-[0.22em] uppercase text-emerald-900">
-                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
-                    SPROUTS • GYM SPECIAL COMBOS •</span>
-                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
-                    SPROUTS • GYM SPECIAL COMBOS •</span>
-                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
-                    SPROUTS • GYM SPECIAL COMBOS •</span>
-                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
-                    SPROUTS • GYM SPECIAL COMBOS •</span>
+            <div class="marquee-track font-display font-semibold text-sm sm:text-base tracking-[0.22em] uppercase text-emerald-900">
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • GYM SPECIAL COMBOS •</span>
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • GYM SPECIAL COMBOS •</span>
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • GYM SPECIAL COMBOS •</span>
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • GYM SPECIAL COMBOS •</span>
             </div>
         </div>
 
         <!-- Menu Section -->
         <section id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-28">
             <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
-                <span class="text-orange-600 font-bold text-xs uppercase tracking-[0.25em]">Crafted For
-                    Performance</span>
+                <span class="text-orange-600 font-bold text-xs uppercase tracking-[0.25em]">Crafted For Performance</span>
                 <h2 class="font-display font-bold text-4xl sm:text-6xl uppercase tracking-tight text-slate-900">
                     The Power <span class="text-emerald-600">Menu</span>
                 </h2>
-                <p class="text-slate-600 text-sm sm:text-base">Select your workout fuel below and send your order
-                    directly on WhatsApp in one tap.</p>
+                <p class="text-slate-600 text-sm sm:text-base">Tap any item to view details, or use the quick goal bundles below to build your cart in one click.</p>
             </div>
 
-            <!-- Pre-Order Model Banner (English) -->
+            <!-- Pre-Order Model Banner (English + Live IST Cutoff Note) -->
             <div id="preorder"
-                class="mb-10 max-w-4xl mx-auto glass rounded-3xl p-5 sm:p-6 border border-amber-400/50 shadow-[0_12px_32px_-16px_rgba(245,158,11,0.3)]">
-                <div
-                    class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
+                class="mb-8 max-w-4xl mx-auto glass rounded-3xl p-5 sm:p-6 border border-amber-400/50 shadow-[0_12px_32px_-16px_rgba(245,158,11,0.3)]">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
                     <div class="flex items-center gap-2.5">
-                        <div
-                            class="w-9 h-9 rounded-xl bg-amber-100 border border-amber-300 flex items-center justify-center text-amber-700 shrink-0">
+                        <div class="w-9 h-9 rounded-xl bg-amber-100 border border-amber-300 flex items-center justify-center text-amber-700 shrink-0">
                             <i data-lucide="clock" class="w-5 h-5"></i>
                         </div>
                         <h3 class="font-display font-bold text-xl uppercase tracking-wide text-slate-900 leading-tight">
-                            Pre-Order Model <span
-                                class="text-emerald-600 text-xs font-sans font-bold tracking-normal ml-1">• Fresh
-                                Daily</span>
+                            Pre-Order Model <span class="text-emerald-600 text-xs font-sans font-bold tracking-normal ml-1">• Fresh Daily</span>
                         </h3>
                     </div>
-                    <span
-                        class="inline-flex self-start sm:self-auto items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">
+                    <span class="inline-flex self-start sm:self-auto items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">
                         <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
                         Free ≤ 3 km • ₹10/km after
                     </span>
@@ -411,54 +326,71 @@
 
                 <div class="grid sm:grid-cols-2 gap-3.5">
                     <div class="flex items-start gap-3 p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
-                        <div
-                            class="w-10 h-10 rounded-xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700 shrink-0">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700 shrink-0">
                             <i data-lucide="sunrise" class="w-5 h-5"></i>
                         </div>
                         <div>
-                            <span
-                                class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 block mb-0.5">Morning
-                                Breakfast</span>
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 block mb-0.5">Morning Breakfast</span>
                             <p class="text-sm font-semibold text-slate-800 leading-snug">
-                                Order by <span class="text-slate-950 font-extrabold">9:00 PM</span> the previous night
-                                for morning breakfast.
+                                Order by <span class="text-slate-950 font-extrabold">9:00 PM</span> the previous night for morning breakfast.
                             </p>
                         </div>
                     </div>
 
                     <div class="flex items-start gap-3 p-4 rounded-2xl bg-orange-50/75 border border-orange-200">
-                        <div
-                            class="w-10 h-10 rounded-xl bg-orange-100 border border-orange-300 flex items-center justify-center text-orange-700 shrink-0">
+                        <div class="w-10 h-10 rounded-xl bg-orange-100 border border-orange-300 flex items-center justify-center text-orange-700 shrink-0">
                             <i data-lucide="sunset" class="w-5 h-5"></i>
                         </div>
                         <div>
-                            <span
-                                class="text-xs font-extrabold uppercase tracking-wider text-orange-700 block mb-0.5">Evening
-                                Post-Workout</span>
+                            <span class="text-xs font-extrabold uppercase tracking-wider text-orange-700 block mb-0.5">Evening Post-Workout</span>
                             <p class="text-sm font-semibold text-slate-800 leading-snug">
-                                Order by <span class="text-slate-950 font-extrabold">1:00 PM</span> for evening
-                                post-workout.
+                                Order by <span class="text-slate-950 font-extrabold">1:00 PM</span> for evening post-workout.
                             </p>
                         </div>
                     </div>
                 </div>
+                <p id="ist-cutoff-banner" class="mt-3 text-center text-xs font-semibold text-slate-600"></p>
+            </div>
+
+            <!-- Goal-Based Quick Builder -->
+            <div class="max-w-4xl mx-auto mb-10 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <button type="button" onclick="applyGoalBundle('cut')"
+                    class="glass hover:border-emerald-400 rounded-2xl p-3.5 text-left transition active:scale-[0.98] flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl shrink-0">🥗</span>
+                    <div>
+                        <span class="font-display font-bold text-sm uppercase text-slate-900 block">Lean Cut Bundle</span>
+                        <span class="text-[11px] text-slate-600 font-semibold">Moong Sprouts + Watermelon</span>
+                    </div>
+                </button>
+                <button type="button" onclick="applyGoalBundle('bulk')"
+                    class="glass hover:border-amber-400 rounded-2xl p-3.5 text-left transition active:scale-[0.98] flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl shrink-0">🍱</span>
+                    <div>
+                        <span class="font-display font-bold text-sm uppercase text-slate-900 block">Strength / Bulk</span>
+                        <span class="text-[11px] text-slate-600 font-semibold">4-Comp Box + Banana Bowl</span>
+                    </div>
+                </button>
+                <button type="button" onclick="applyGoalBundle('recovery')"
+                    class="glass hover:border-orange-400 rounded-2xl p-3.5 text-left transition active:scale-[0.98] flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-orange-100 text-orange-700 flex items-center justify-center text-xl shrink-0">⚡</span>
+                    <div>
+                        <span class="font-display font-bold text-sm uppercase text-slate-900 block">Post-Gym Recovery</span>
+                        <span class="text-[11px] text-slate-600 font-semibold">Protein Salad + Mixed Sprouts</span>
+                    </div>
+                </button>
             </div>
 
             <!-- Filter Bar -->
             <div class="sticky top-20 z-30 flex justify-center mb-12">
                 <div class="glass-strong p-1.5 rounded-full flex flex-wrap justify-center gap-1.5 shadow-lg">
                     <button onclick="setFilter('all')" data-tab="all"
-                        class="filter-pill active px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent transition">All
-                        Items</button>
+                        class="filter-pill active px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent transition">All Items</button>
                     <button onclick="setFilter('sprouts')" data-tab="sprouts"
-                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-emerald-700 transition">Pre
-                        & Post-Workout Sprouts</button>
+                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-emerald-700 transition">Pre & Post-Workout Sprouts</button>
                     <button onclick="setFilter('fruits')" data-tab="fruits"
-                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-orange-700 transition">Natural
-                        Energy Fruits</button>
+                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-orange-700 transition">Natural Energy Fruits</button>
                     <button onclick="setFilter('combos')" data-tab="combos"
-                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-amber-700 transition">Gym
-                        Special Combos</button>
+                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-amber-700 transition">Gym Special Combos</button>
                 </div>
             </div>
 
@@ -466,22 +398,17 @@
         </section>
 
         <!-- Footer -->
-        <footer id="contact"
-            class="relative z-10 border-t border-slate-200 bg-slate-50 pt-16 pb-28 sm:pb-14 px-4 sm:px-6 lg:px-8">
+        <footer id="contact" class="relative z-10 border-t border-slate-200 bg-slate-50 pt-16 pb-28 sm:pb-14 px-4 sm:px-6 lg:px-8">
             <div class="max-w-7xl mx-auto">
                 <div class="grid md:grid-cols-12 gap-8 items-center mb-12">
                     <div class="md:col-span-5 space-y-4 text-center md:text-left">
-                        <div
-                            class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-800 text-xs font-bold uppercase tracking-widest">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-800 text-xs font-bold uppercase tracking-widest">
                             Orders & Gym Delivery
                         </div>
-                        <h2 class="font-display font-bold text-3xl sm:text-5xl uppercase text-slate-900 tracking-tight">
-                            Ready To Order?</h2>
-                        <p class="text-slate-600 text-sm sm:text-base">Free delivery within 3 km of Jivrajpark. Nominal
-                            per-km charge after 3 km.</p>
+                        <h2 class="font-display font-bold text-3xl sm:text-5xl uppercase text-slate-900 tracking-tight">Ready To Order?</h2>
+                        <p class="text-slate-600 text-sm sm:text-base">Free delivery within 3 km of Jivrajpark. Nominal per-km charge after 3 km.</p>
                         <div class="pt-1 flex flex-col sm:flex-row items-center md:items-start gap-2.5">
-                            <div
-                                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs sm:text-sm font-semibold shadow-sm">
+                            <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs sm:text-sm font-semibold shadow-sm">
                                 <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600 shrink-0"></i>
                                 <span>Jivrajpark, Ahmedabad, Gujarat 380051</span>
                             </div>
@@ -496,16 +423,12 @@
                     <div class="md:col-span-7 grid sm:grid-cols-2 gap-4">
                         <div class="glass rounded-3xl p-5 border border-emerald-200 space-y-4">
                             <div class="flex items-center gap-3">
-                                <div
-                                    class="w-11 h-11 rounded-2xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700">
+                                <div class="w-11 h-11 rounded-2xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700">
                                     <i data-lucide="phone-call" class="w-5 h-5"></i>
                                 </div>
                                 <div>
-                                    <span
-                                        class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Primary
-                                        Order Line</span>
-                                    <span class="font-display font-bold text-2xl text-slate-900 tracking-wide">+91 79842
-                                        74657</span>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Primary Order Line</span>
+                                    <span class="font-display font-bold text-2xl text-slate-900 tracking-wide">+91 79842 74657</span>
                                 </div>
                             </div>
                             <div class="flex gap-2">
@@ -524,16 +447,12 @@
 
                         <div class="glass rounded-3xl p-5 border border-orange-200 space-y-4">
                             <div class="flex items-center gap-3">
-                                <div
-                                    class="w-11 h-11 rounded-2xl bg-orange-100 border border-orange-300 flex items-center justify-center text-orange-700">
+                                <div class="w-11 h-11 rounded-2xl bg-orange-100 border border-orange-300 flex items-center justify-center text-orange-700">
                                     <i data-lucide="phone-call" class="w-5 h-5"></i>
                                 </div>
                                 <div>
-                                    <span
-                                        class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Secondary
-                                        Order Line</span>
-                                    <span class="font-display font-bold text-2xl text-slate-900 tracking-wide">+91 72111
-                                        72579</span>
+                                    <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Secondary Order Line</span>
+                                    <span class="font-display font-bold text-2xl text-slate-900 tracking-wide">+91 72111 72579</span>
                                 </div>
                             </div>
                             <div class="flex gap-2">
@@ -552,14 +471,12 @@
                     </div>
                 </div>
 
-                <div
-                    class="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+                <div class="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
                     <div class="font-display font-bold text-lg sm:text-xl tracking-widest uppercase text-emerald-700">
                         Eat Healthy • Stay Fit • Be Strong
                     </div>
                     <p class="text-xs text-slate-500">
-                        Proprietor: <strong class="text-slate-800">Shivkaran Kesharvani</strong> • Jivrajpark, Ahmedabad
-                        380051
+                        Proprietor: <strong class="text-slate-800">Shivkaran Kesharvani</strong> • Jivrajpark, Ahmedabad 380051
                     </p>
                 </div>
             </div>
@@ -586,8 +503,7 @@
         <button onclick="toggleCart(true)"
             class="w-full px-5 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-amber-400 text-white shadow-[0_15px_35px_rgba(22,163,74,0.35)] flex items-center justify-between font-bold active:scale-[0.98] transition">
             <div class="flex items-center gap-3">
-                <span id="bar-item-count"
-                    class="px-2.5 py-1 rounded-lg bg-white text-emerald-700 text-xs font-extrabold">0 items</span>
+                <span id="bar-item-count" class="px-2.5 py-1 rounded-lg bg-white text-emerald-700 text-xs font-extrabold">0 items</span>
                 <span class="font-display font-bold text-lg uppercase tracking-wide" id="bar-subtotal">₹0</span>
             </div>
             <span class="flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wider">
@@ -596,89 +512,99 @@
         </button>
     </div>
 
-    <!-- Slide-Over Cart Drawer -->
-    <div id="cart-backdrop" onclick="toggleCart(false)"
-        class="fixed inset-0 bg-slate-950/40 backdrop-blur-sm z-50 hidden"></div>
+    <!-- Slide-Over Cart Drawer (Mobile-Friendly) -->
+    <div id="cart-backdrop" onclick="toggleCart(false)" class="fixed inset-0 bg-slate-950/40 backdrop-blur-sm z-50 hidden"></div>
     <aside id="cart-drawer"
-        class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-white border-l border-slate-200 z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col shadow-2xl">
-        <div class="px-6 py-5 border-b border-slate-200 bg-slate-50 flex items-center justify-between">
+        class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-white border-l border-slate-200 z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col shadow-2xl h-[100dvh]">
+        <div class="px-5 py-3.5 border-b border-slate-200 bg-slate-50 flex items-center justify-between shrink-0">
             <div>
-                <h3 class="font-display font-bold text-2xl uppercase tracking-wide text-slate-900">Your Order</h3>
-                <p id="cart-subtitle" class="text-xs text-emerald-600 font-semibold">0 items added</p>
+                <h3 class="font-display font-bold text-xl uppercase tracking-wide text-slate-900 leading-tight">Your Order</h3>
+                <p id="cart-subtitle" class="text-[11px] text-emerald-600 font-semibold">0 items added</p>
             </div>
-            <button onclick="toggleCart(false)"
-                class="w-9 h-9 rounded-full bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center transition">
-                <i data-lucide="x" class="w-5 h-5"></i>
-            </button>
+            <div class="flex items-center gap-2">
+                <button id="reorder-last-btn" type="button" onclick="reorderLastOrder()"
+                    class="hidden px-2.5 py-1 rounded-full bg-amber-100 hover:bg-amber-200 border border-amber-300 text-amber-800 text-[10px] font-bold uppercase tracking-wider transition">
+                    Repeat Last
+                </button>
+                <button onclick="toggleCart(false)"
+                    class="w-8 h-8 rounded-full bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center transition">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
         </div>
 
-        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+        <div id="cart-items-container" class="flex-1 min-h-[120px] overflow-y-auto px-4 py-3 space-y-2.5 bg-white"></div>
 
-        <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-3.5">
-            <div
-                class="rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-[11px] text-slate-700 space-y-0.5 leading-snug">
-                <p><strong class="text-emerald-700">Morning Breakfast:</strong> Order by 9:00 PM the previous night.</p>
-                <p><strong class="text-orange-700">Evening Post-Workout:</strong> Order by 1:00 PM.</p>
+        <div class="shrink-0 max-h-[68dvh] overflow-y-auto px-4 py-3 border-t border-slate-200 bg-slate-50 space-y-2.5">
+            <div id="drawer-cutoff-note"
+                class="rounded-xl bg-amber-50 border border-amber-200 px-3 py-1.5 text-[11px] text-slate-700 space-y-0.5 leading-snug">
+                <p><strong class="text-emerald-700">Morning:</strong> Order by 9:00 PM night before.</p>
+                <p><strong class="text-orange-700">Evening:</strong> Order by 1:00 PM.</p>
+            </div>
+
+            <div id="form-error-banner"
+                class="hidden rounded-xl bg-rose-50 border border-rose-300 px-3 py-2 text-[11px] font-semibold text-rose-700"></div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                <div class="space-y-1">
+                    <label for="customer-name" class="text-[11px] font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1">
+                        <i data-lucide="user" class="w-3 h-3 text-amber-600"></i> Your Name *
+                    </label>
+                    <input id="customer-name" type="text" placeholder="Enter your name..."
+                        oninput="clearFieldError('customer-name', 'name-error')"
+                        class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs text-slate-900 placeholder:text-slate-400 transition">
+                    <p id="name-error" class="hidden text-[10px] font-semibold text-rose-600"></p>
+                </div>
+
+                <div class="space-y-1">
+                    <label for="delivery-time" class="text-[11px] font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1">
+                        <i data-lucide="clock" class="w-3 h-3 text-emerald-600"></i> Delivery Time *
+                    </label>
+                    <select id="delivery-time" onchange="clearFieldError('delivery-time', 'time-error')"
+                        class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-2.5 py-2 text-xs text-slate-900 font-semibold transition">
+                        <option value="">Select slot...</option>
+                        <optgroup label="Morning (7 AM – 11 AM)">
+                            <option value="7 AM">7 AM</option>
+                            <option value="8 AM">8 AM</option>
+                            <option value="9 AM">9 AM</option>
+                            <option value="10 AM">10 AM</option>
+                            <option value="11 AM">11 AM</option>
+                        </optgroup>
+                        <optgroup label="Evening (6 PM – 9 PM)">
+                            <option value="6 PM">6 PM</option>
+                            <option value="7 PM">7 PM</option>
+                            <option value="8 PM">8 PM</option>
+                            <option value="9 PM">9 PM</option>
+                        </optgroup>
+                    </select>
+                    <p id="time-error" class="hidden text-[10px] font-semibold text-rose-600"></p>
+                </div>
             </div>
 
             <div class="space-y-1.5">
-                <label for="customer-name"
-                    class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
-                    <i data-lucide="user" class="w-3.5 h-3.5 text-amber-600"></i> Your Name
-                </label>
-                <input id="customer-name" type="text" placeholder="Enter your name..."
-                    class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition">
-            </div>
-
-            <div class="space-y-1.5">
-                <label for="delivery-time"
-                    class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
-                    <i data-lucide="clock" class="w-3.5 h-3.5 text-emerald-600"></i> Delivery Time
-                </label>
-                <select id="delivery-time"
-                    class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs sm:text-sm text-slate-900 font-semibold transition">
-                    <optgroup label="Morning (Pre-order by 9:00 PM night before)">
-                        <option value="7 AM">7 AM</option>
-                        <option value="8 AM">8 AM</option>
-                        <option value="9 AM">9 AM</option>
-                        <option value="10 AM">10 AM</option>
-                        <option value="11 AM">11 AM</option>
-                    </optgroup>
-                    <optgroup label="Evening (Pre-order by 1:00 PM)">
-                        <option value="6 PM">6 PM</option>
-                        <option value="7 PM">7 PM</option>
-                        <option value="8 PM">8 PM</option>
-                        <option value="9 PM">9 PM</option>
-                    </optgroup>
-                </select>
-            </div>
-
-            <div class="space-y-2">
                 <div class="flex items-center justify-between">
-                    <label for="delivery-location"
-                        class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
-                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-600"></i> Delivery Address
-                        (Auto-Checked)
+                    <label for="delivery-location" class="text-[11px] font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1">
+                        <i data-lucide="map-pin" class="w-3 h-3 text-emerald-600"></i> Delivery Address *
                     </label>
                     <button type="button" id="gps-btn" onclick="detectLocation()"
                         class="inline-flex items-center gap-1 text-[11px] font-bold text-amber-600 hover:text-amber-700 transition">
-                        <i data-lucide="locate-fixed" class="w-3.5 h-3.5"></i> <span>Use GPS</span>
+                        <i data-lucide="locate-fixed" class="w-3 h-3"></i> <span>Use GPS</span>
                     </button>
                 </div>
-                <textarea id="delivery-location" rows="2" oninput="scheduleAddressAutoCheck()"
-                    placeholder="Type area in Ahmedabad (e.g. Vejalpur, Prahlad Nagar, Satellite) or tap GPS..."
-                    class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 resize-none transition"></textarea>
+                <textarea id="delivery-location" rows="2"
+                    oninput="clearFieldError('delivery-location', 'address-error'); scheduleAddressAutoCheck();"
+                    placeholder="Area in Ahmedabad (e.g. Vejalpur, Prahlad Nagar) or tap GPS..."
+                    class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-1.5 text-xs text-slate-900 placeholder:text-slate-400 resize-none transition"></textarea>
+                <p id="address-error" class="hidden text-[10px] font-semibold text-rose-600"></p>
 
                 <div id="address-check-status"
-                    class="flex items-center justify-between gap-2 text-[11px] px-2.5 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold">
+                    class="flex items-center justify-between gap-2 text-[11px] px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold">
                     <span id="address-status-text">Origin: Jivrajpark • Free up to 3 km</span>
-                    <span id="address-source-badge"
-                        class="text-[10px] uppercase tracking-wider font-extrabold text-emerald-700">Auto</span>
+                    <span id="address-source-badge" class="text-[10px] uppercase tracking-wider font-extrabold text-emerald-700">Auto</span>
                 </div>
             </div>
 
-            <!-- Price Breakdown -->
-            <div class="space-y-1.5 pt-1 text-sm">
+            <div class="space-y-1 pt-0.5 text-xs">
                 <div class="flex items-center justify-between text-slate-600">
                     <span>Subtotal</span>
                     <span id="cart-subtotal-price" class="font-bold text-slate-900">₹0</span>
@@ -687,21 +613,152 @@
                     <span id="delivery-label">Delivery Charge (≤ 3 km)</span>
                     <span id="cart-delivery-price" class="font-bold text-emerald-600">FREE</span>
                 </div>
-                <div class="flex items-center justify-between pt-2 border-t border-slate-200">
+                <div class="flex items-center justify-between pt-1.5 border-t border-slate-200">
                     <span class="text-sm font-bold text-slate-800">Grand Total</span>
-                    <span id="cart-total-price" class="font-display font-bold text-3xl text-emerald-700">₹0</span>
+                    <span id="cart-total-price" class="font-display font-bold text-2xl text-emerald-700">₹0</span>
                 </div>
             </div>
 
-            <button onclick="sendWhatsAppOrder()"
-                class="w-full py-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 active:scale-[0.98] transition text-white font-display font-bold text-lg uppercase tracking-wider shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2">
-                <i data-lucide="message-circle" class="w-5 h-5 stroke-[2.5]"></i>
-                <span>Send Order via WhatsApp</span>
+            <button type="button" onclick="startOrderPaymentFlow()"
+                class="w-full py-3 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 active:scale-[0.98] transition text-white font-display font-bold text-base uppercase tracking-wider shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2">
+                <i data-lucide="message-circle" class="w-4 h-4 stroke-[2.5]"></i>
+                <span>Proceed to Payment & Order</span>
             </button>
-            <p class="text-center text-[11px] text-slate-500">Opens WhatsApp to <strong class="text-slate-800">+91 79842
-                    74657</strong></p>
+            <p class="text-center text-[10px] text-slate-500">Opens WhatsApp to <strong class="text-slate-800">+91 79842 74657</strong></p>
         </div>
     </aside>
+
+    <!-- Item Details Screen Modal -->
+    <div id="item-details-backdrop" onclick="closeItemDetails()" class="fixed inset-0 bg-slate-950/50 backdrop-blur-sm z-50 hidden"></div>
+    <div id="item-details-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div class="w-full max-w-md rounded-3xl bg-white border border-slate-200 shadow-2xl overflow-hidden">
+            <div class="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                <span id="id-category-badge"
+                    class="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-[10px] font-extrabold uppercase tracking-wider">
+                    Menu Item
+                </span>
+                <button type="button" onclick="closeItemDetails()"
+                    class="w-8 h-8 rounded-full bg-white border border-slate-200 text-slate-700 flex items-center justify-center">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <div class="p-5 space-y-4">
+                <div class="flex items-center gap-4">
+                    <div id="id-emoji"
+                        class="w-16 h-16 rounded-2xl bg-emerald-50 border border-emerald-200 flex items-center justify-center text-4xl shrink-0">
+                        🥗
+                    </div>
+                    <div class="min-w-0 flex-1">
+                        <h3 id="id-name" class="font-display font-bold text-2xl text-slate-900 leading-tight"></h3>
+                        <div class="flex items-center gap-2 mt-1">
+                            <span id="id-price" class="font-display font-bold text-xl text-emerald-700"></span>
+                            <span id="id-weight" class="px-2.5 py-0.5 rounded-full bg-slate-100 border border-slate-200 text-amber-700 text-xs font-semibold"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <p id="id-description" class="text-sm text-slate-600 leading-relaxed"></p>
+
+                <div id="id-highlights" class="flex flex-wrap gap-1.5"></div>
+
+                <div class="rounded-2xl bg-amber-50 border border-amber-200 px-3.5 py-2.5 text-xs text-slate-700">
+                    <strong class="text-amber-800">Pre-Order Cutoff:</strong> <span id="id-cutoff"></span>
+                </div>
+
+                <div id="id-actions" class="pt-1"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Unified Payment Flow Modal (Full Payment OR Cash on Hand) -->
+    <div id="payment-modal-backdrop" class="fixed inset-0 bg-slate-950/50 backdrop-blur-sm z-50 hidden"></div>
+    <div id="payment-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4">
+        <div class="w-full max-w-md rounded-3xl bg-white border border-slate-200 shadow-2xl overflow-hidden">
+            <div class="px-5 py-4 bg-slate-50 border-b border-slate-200 flex items-center justify-between">
+                <div>
+                    <h4 class="font-display font-bold text-xl uppercase text-slate-900">Payment & Confirmation</h4>
+                    <p id="pm-order-subtitle" class="text-xs font-semibold text-emerald-700"></p>
+                </div>
+                <button type="button" onclick="closePaymentModal()"
+                    class="w-8 h-8 rounded-full bg-white border border-slate-200 text-slate-700 flex items-center justify-center">
+                    <i data-lucide="x" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+            <div class="p-5 space-y-3.5 text-xs">
+                <div class="space-y-1">
+                    <label for="pm-method-select" class="text-[11px] font-bold uppercase text-slate-700">Select Payment Mode</label>
+                    <select id="pm-method-select" onchange="syncPaymentModalMode()"
+                        class="w-full rounded-xl bg-slate-50 border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs text-slate-900 font-semibold">
+                        <option value="full_payment">Full Payment (100% UPI / QR)</option>
+                        <option value="cash_on_hand">Cash on Hand (Pay on Delivery)</option>
+                    </select>
+                </div>
+
+                <div class="rounded-2xl bg-emerald-50 border border-emerald-200 p-3.5 space-y-1.5">
+                    <div class="flex justify-between text-slate-700">
+                        <span>Order Grand Total</span>
+                        <span id="pm-grand-total" class="font-extrabold text-slate-900 text-sm">₹0</span>
+                    </div>
+                    <div class="flex justify-between text-emerald-800 font-semibold">
+                        <span id="pm-due-label">Amount Due Now</span>
+                        <span id="pm-due-amount" class="font-extrabold">₹0</span>
+                    </div>
+                </div>
+
+                <div id="pm-upi-section" class="space-y-3">
+                    <div class="flex flex-col items-center justify-center rounded-2xl bg-slate-50 border border-slate-200 p-3 space-y-1.5">
+                        <img id="pm-qr-img" src="" alt="Scan to pay via UPI" class="w-36 h-36 rounded-lg bg-white p-1 border border-slate-200">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500">
+                            Order Ref: <strong id="pm-order-id" class="text-slate-800"></strong>
+                        </span>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-2 rounded-xl bg-slate-50 border border-slate-200 px-3 py-2">
+                        <div class="min-w-0">
+                            <span class="text-[10px] uppercase font-bold text-slate-500 block">Pay to UPI ID</span>
+                            <span id="pm-upi-id" class="font-mono font-bold text-slate-900 truncate block"></span>
+                        </div>
+                        <button type="button" onclick="copyUpiId()"
+                            class="px-2.5 py-1.5 rounded-lg bg-white border border-slate-300 text-emerald-700 font-bold text-[11px] shrink-0">
+                            Copy
+                        </button>
+                    </div>
+
+                    <a id="pm-upi-intent-link" href="#"
+                        class="w-full py-2.5 rounded-xl bg-amber-400 hover:brightness-105 text-slate-950 font-bold text-xs uppercase tracking-wider flex items-center justify-center gap-1.5 transition">
+                        <i data-lucide="smartphone" class="w-4 h-4"></i>
+                        <span>Open UPI App (GPay / PhonePe / Paytm)</span>
+                    </a>
+
+                    <div class="space-y-1">
+                        <label for="pm-utr-input" class="text-[11px] font-bold uppercase text-slate-700">12-Digit UPI Ref / UTR Number *</label>
+                        <input id="pm-utr-input" type="text" maxlength="12" inputmode="numeric" placeholder="e.g. 601234567890"
+                            class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs text-slate-900">
+                        <p class="text-[10px] text-slate-500">Self-reported — order is confirmed after we verify the credit in our UPI app.</p>
+                    </div>
+                </div>
+
+                <div id="pm-cash-section" class="hidden space-y-2">
+                    <div class="rounded-2xl bg-amber-50 border border-amber-200 p-3 text-slate-700 leading-relaxed">
+                        Pay the full order amount in cash directly to the delivery rider at your gym or home.
+                    </div>
+                    <div class="space-y-1">
+                        <label for="pm-change-note" class="text-[11px] font-bold uppercase text-slate-700">Rider Change Note (Optional)</label>
+                        <input id="pm-change-note" type="text" placeholder="e.g. Carrying ₹500 note, need change"
+                            class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs text-slate-900">
+                    </div>
+                </div>
+
+                <button type="button" id="pm-confirm-btn" onclick="confirmPaymentAndSendOrder()"
+                    class="w-full py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 text-white font-display font-bold text-base uppercase tracking-wider shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2">
+                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                    <span id="pm-confirm-label">I Paid Full Amount — Send Order</span>
+                </button>
+            </div>
+        </div>
+    </div>
 
     <!-- Toast Notification -->
     <div id="toast"
@@ -711,14 +768,24 @@
     </div>
 
     <script>
-        // Delivery Pricing Rules (Jivrajpark Metro Station reference)
         const DELIVERY_CONFIG = {
-            origin: { lat: 23.00551, lng: 72.53357 }, // Jivrajpark, Ahmedabad 380051
+            origin: { lat: 23.00551, lng: 72.53357 },
             freeRadiusKm: 3,
-            ratePerExtraKm: 10 // ₹10 per km after 3 km
+            ratePerExtraKm: 10
         };
 
-        // Fast offline fallback for common Ahmedabad localities
+        const PAYMENT_CONFIG = {
+            upiId: '7984274657@upi'
+        };
+
+        const LAST_ORDER_KEY = 'kf_last_order_v1';
+
+        const GOAL_BUNDLES = {
+            cut: { label: 'Lean Cut Bundle', items: ['s1', 'f4'] },
+            bulk: { label: 'Strength / Bulk Bundle', items: ['c3', 'f1'] },
+            recovery: { label: 'Post-Gym Recovery Bundle', items: ['s5', 's3'] }
+        };
+
         const AHMEDABAD_LOCALITIES = {
             'jivrajpark': { lat: 23.0055, lng: 72.5336 },
             'jivraj park': { lat: 23.0055, lng: 72.5336 },
@@ -738,22 +805,20 @@
         };
 
         const menuData = [
-            { id: 's1', category: 'sprouts', name: 'Moong Sprouts', weight: '200g', benefit: 'Light & High Fiber', price: 60, emoji: '🟢' },
-            { id: 's2', category: 'sprouts', name: 'Kala Chana', weight: '200g', benefit: 'Iron & Muscle Stamina', price: 60, emoji: '🟤' },
-            { id: 's3', category: 'sprouts', name: 'Mixed Sprouts', weight: '250g', benefit: 'Muscle Recovery', price: 70, emoji: '🥣' },
-            { id: 's4', category: 'sprouts', name: 'Sprouts Masala Chaat', weight: '250g', benefit: 'Tasty & High Protein', price: 80, emoji: '🥗' },
-            { id: 's5', category: 'sprouts', name: 'Protein Sprouts Salad', weight: '300g', benefit: '50g Paneer + Veggies', price: 90, emoji: '🥙' },
-
-            { id: 'f1', category: 'fruits', name: 'Banana Bowl', weight: '150g', benefit: 'Instant Energy', price: 30, emoji: '🍌' },
-            { id: 'f2', category: 'fruits', name: 'Apple Bowl', weight: '200g', benefit: 'High Endurance', price: 50, emoji: '🍎' },
-            { id: 'f3', category: 'fruits', name: 'Papaya Bowl', weight: '200g', benefit: 'Digestion & Fiber', price: 40, emoji: '🥭' },
-            { id: 'f4', category: 'fruits', name: 'Watermelon Bowl', weight: '250g', benefit: 'Hydration & Pump', price: 40, emoji: '🍉' },
-            { id: 'f5', category: 'fruits', name: 'Pomegranate Bowl', weight: '200g', benefit: 'Blood Flow Boost', price: 75, emoji: '🍒' },
-            { id: 'f6', category: 'fruits', name: 'Fruit Bowl Mix', weight: '300g', benefit: 'Multi-Vitamin Fuel', price: 90, emoji: '🍊' },
-
-            { id: 'c1', category: 'combos', name: 'Sprouts & Fruit Power Bowl', weight: '350g', benefit: 'High Protein + Carbs', price: 100, emoji: '⚡', ribbon: 'POPULAR' },
-            { id: 'c2', category: 'combos', name: 'Chana Fruit Chaat', weight: '300g', benefit: 'Pre-Workout Fuel', price: 90, emoji: '🔥', ribbon: 'ENERGY BOOST' },
-            { id: 'c3', category: 'combos', name: '4-Compartment Fitness Combo Box', weight: '425g', benefit: 'Ultimate Gym Meal', price: 120, emoji: '🍱', ribbon: 'BEST VALUE' },
+            { id: 's1', category: 'sprouts', name: 'Moong Sprouts', weight: '200g', benefit: 'Light & High Fiber', price: 60, emoji: '🟢', description: 'Freshly sprouted green moong for easy digestion, steady energy, and clean plant protein.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Clean Protein', 'High Fiber', 'Low Fat'] },
+            { id: 's2', category: 'sprouts', name: 'Kala Chana', weight: '200g', benefit: 'Iron & Muscle Stamina', price: 60, emoji: '🟤', description: 'Nutrient-dense black chickpeas packed with iron and slow-release carbs for strength training.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Iron Rich', 'Strength Fuel', 'Satiating'] },
+            { id: 's3', category: 'sprouts', name: 'Mixed Sprouts', weight: '250g', benefit: 'Muscle Recovery', price: 70, emoji: '🥣', description: 'Balanced blend of sprouted legumes to support post-workout repair and daily macros.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Amino Profile', 'Recovery Bowl', '250g Pack'] },
+            { id: 's4', category: 'sprouts', name: 'Sprouts Masala Chaat', weight: '250g', benefit: 'Tasty & High Protein', price: 80, emoji: '🥗', description: 'Sprouts tossed with lemon, chaat spices, onion, and herbs for a punchy gym snack.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Tangy Masala', 'High Protein', 'Zero Deep Fry'] },
+            { id: 's5', category: 'sprouts', name: 'Protein Sprouts Salad', weight: '300g', benefit: '50g Paneer + Veggies', price: 90, emoji: '🥙', description: 'Heavyweight recovery bowl combining fresh sprouts, paneer cubes, and crunchy veggies.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Paneer Boost', '300g Meal', 'Post-Workout'] },
+            { id: 'f1', category: 'fruits', name: 'Banana Bowl', weight: '150g', benefit: 'Instant Energy', price: 30, emoji: '🍌', description: 'Potassium-rich sliced bananas for quick pre-workout glycogen and cramp prevention.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Fast Carbs', 'Potassium', 'Pre-Workout'] },
+            { id: 'f2', category: 'fruits', name: 'Apple Bowl', weight: '200g', benefit: 'High Endurance', price: 50, emoji: '🍎', description: 'Crisp, hydrating apple slices with natural antioxidants for sustained cardio sessions.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Antioxidants', 'Hydrating', '200g Bowl'] },
+            { id: 'f3', category: 'fruits', name: 'Papaya Bowl', weight: '200g', benefit: 'Digestion & Fiber', price: 40, emoji: '🥭', description: 'Enzyme-rich ripe papaya to keep digestion light on high-protein diet days.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Gut Friendly', 'Low Calorie', 'Fresh Cut'] },
+            { id: 'f4', category: 'fruits', name: 'Watermelon Bowl', weight: '250g', benefit: 'Hydration & Pump', price: 40, emoji: '🍉', description: 'High-water-content cubes with citrulline support for summer workouts and pump.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Electrolyte Hydration', '250g Bowl', 'Light'] },
+            { id: 'f5', category: 'fruits', name: 'Pomegranate Bowl', weight: '200g', benefit: 'Blood Flow Boost', price: 75, emoji: '🍒', description: 'Ruby arils rich in polyphenols to support circulation and recovery.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Polyphenols', 'Circulation', 'Premium'] },
+            { id: 'f6', category: 'fruits', name: 'Fruit Bowl Mix', weight: '300g', benefit: 'Multi-Vitamin Fuel', price: 90, emoji: '🍊', description: 'Seasonal multi-fruit medley delivering broad micronutrients in one 300g bowl.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Multi-Vitamin', '300g Mix', 'Daily Fuel'] },
+            { id: 'c1', category: 'combos', name: 'Sprouts & Fruit Power Bowl', weight: '350g', benefit: 'High Protein + Carbs', price: 100, emoji: '⚡', ribbon: 'POPULAR', description: 'Pairs protein-rich sprouts with natural fruit carbs for balanced pre- or post-gym fueling.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Protein + Carbs', '350g Combo', 'Popular'] },
+            { id: 'c2', category: 'combos', name: 'Chana Fruit Chaat', weight: '300g', benefit: 'Pre-Workout Fuel', price: 90, emoji: '🔥', ribbon: 'ENERGY BOOST', description: 'Savory kala chana balanced with sweet fruit notes for a fast, energizing gym box.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['Stamina Mix', '300g Box', 'Energy Boost'] },
+            { id: 'c3', category: 'combos', name: '4-Compartment Fitness Combo Box', weight: '425g', benefit: 'Ultimate Gym Meal', price: 120, emoji: '🍱', ribbon: 'BEST VALUE', description: 'Four-section meal box keeping sprouts, fruits, and sides separated for peak freshness.', cutoffNote: 'Morning: 9:00 PM night before • Evening: 1:00 PM', highlights: ['4 Compartments', '425g Meal', 'Best Value'] },
         ];
 
         const sectionMeta = {
@@ -768,27 +833,86 @@
         let detectedDistanceKm = null;
         let addressCheckTimer = null;
         let lastCheckedQuery = '';
+        let pendingOrderContext = null;
+
+        function getIstHour() {
+            const parts = new Intl.DateTimeFormat('en-IN', {
+                timeZone: 'Asia/Kolkata',
+                hour: 'numeric',
+                hour12: false
+            }).formatToParts(new Date());
+            const hourPart = parts.find(p => p.type === 'hour');
+            return hourPart ? parseInt(hourPart.value, 10) : new Date().getHours();
+        }
+
+        function updateIstCutoffStatus() {
+            const hour = getIstHour();
+            const banner = document.getElementById('ist-cutoff-banner');
+            if (!banner) return;
+            if (hour < 13) {
+                banner.innerHTML = 'IST Live: <span class="text-emerald-700">Evening (6–9 PM) open for today</span> • Morning (7–11 AM) is for tomorrow.';
+            } else if (hour < 21) {
+                banner.innerHTML = 'IST Live: <span class="text-orange-700">Today\'s 1:00 PM evening cutoff passed</span> • Morning (7–11 AM) open for tomorrow until 9:00 PM.';
+            } else {
+                banner.innerHTML = 'IST Live: <span class="text-amber-700">After 9:00 PM cutoff</span> — new orders will be scheduled for the next available batch.';
+            }
+        }
+
+        function applyGoalBundle(key) {
+            const bundle = GOAL_BUNDLES[key];
+            if (!bundle) return;
+            bundle.items.forEach(id => { cart[id] = (cart[id] || 0) + 1; });
+            updateCartUI();
+            renderMenu();
+            toggleCart(true);
+            showToast(`${bundle.label} added!`);
+        }
+
+        function checkLastOrderButton() {
+            const btn = document.getElementById('reorder-last-btn');
+            if (!btn) return;
+            try {
+                const saved = JSON.parse(localStorage.getItem(LAST_ORDER_KEY) || 'null');
+                btn.classList.toggle('hidden', !saved || !saved.cart || Object.keys(saved.cart).length === 0);
+            } catch (_) {
+                btn.classList.add('hidden');
+            }
+        }
+
+        function reorderLastOrder() {
+            try {
+                const saved = JSON.parse(localStorage.getItem(LAST_ORDER_KEY) || 'null');
+                if (!saved || !saved.cart) return;
+                cart = { ...saved.cart };
+                if (saved.customerName) document.getElementById('customer-name').value = saved.customerName;
+                if (saved.deliveryTime) document.getElementById('delivery-time').value = saved.deliveryTime;
+                if (saved.locationInput) {
+                    document.getElementById('delivery-location').value = saved.locationInput;
+                    scheduleAddressAutoCheck();
+                }
+                updateCartUI();
+                renderMenu();
+                showToast('Last order restored!');
+            } catch (_) {
+                showToast('Could not restore last order');
+            }
+        }
 
         function haversineKm(lat1, lon1, lat2, lon2) {
             const R = 6371;
             const dLat = (lat2 - lat1) * Math.PI / 180;
             const dLon = (lon2 - lon1) * Math.PI / 180;
-            const a =
-                Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-                Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
-                Math.sin(dLon / 2) * Math.sin(dLon / 2);
+            const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) ** 2;
             return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
         }
 
         function setAddressStatus(text, badge, tone = 'ok') {
             const box = document.getElementById('address-check-status');
-            const statusText = document.getElementById('address-status-text');
-            const badgeEl = document.getElementById('address-source-badge');
-            statusText.textContent = text;
-            badgeEl.textContent = badge;
+            document.getElementById('address-status-text').textContent = text;
+            document.getElementById('address-source-badge').textContent = badge;
             box.className = tone === 'charge'
-                ? 'flex items-center justify-between gap-2 text-[11px] px-2.5 py-1.5 rounded-lg bg-orange-50 border border-orange-200 text-orange-800 font-semibold'
-                : 'flex items-center justify-between gap-2 text-[11px] px-2.5 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold';
+                ? 'flex items-center justify-between gap-2 text-[11px] px-2.5 py-1 rounded-lg bg-orange-50 border border-orange-200 text-orange-800 font-semibold'
+                : 'flex items-center justify-between gap-2 text-[11px] px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold';
         }
 
         function scheduleAddressAutoCheck() {
@@ -807,32 +931,23 @@
 
         async function autoCheckDeliveryAddress(rawAddress) {
             const normalized = rawAddress.toLowerCase();
-
-            // 1. Check local Ahmedabad fallback first
             const matchedKey = Object.keys(AHMEDABAD_LOCALITIES).find(k => normalized.includes(k));
             if (matchedKey && rawAddress.length < 28) {
                 const coords = AHMEDABAD_LOCALITIES[matchedKey];
                 detectedDistanceKm = haversineKm(DELIVERY_CONFIG.origin.lat, DELIVERY_CONFIG.origin.lng, coords.lat, coords.lng);
                 gpsMapLink = `https://www.google.com/maps?q=${coords.lat},${coords.lng}`;
                 const calc = getDeliveryCalculation(100);
-                setAddressStatus(
-                    `Matched ${matchedKey} (${detectedDistanceKm.toFixed(1)} km) • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
-                    'Area',
-                    calc.isFree ? 'ok' : 'charge'
-                );
+                setAddressStatus(`Matched ${matchedKey} (${detectedDistanceKm.toFixed(1)} km) • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`, 'Area', calc.isFree ? 'ok' : 'charge');
                 updateCartUI();
                 return;
             }
 
-            // 2. Query OpenStreetMap Nominatim for full address
             const query = normalized.includes('ahmedabad') ? rawAddress : `${rawAddress}, Ahmedabad, Gujarat`;
             if (query === lastCheckedQuery) return;
             lastCheckedQuery = query;
 
             try {
-                const res = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(query)}`, {
-                    headers: { 'Accept': 'application/json' }
-                });
+                const res = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(query)}`, { headers: { 'Accept': 'application/json' } });
                 const results = await res.json();
                 if (Array.isArray(results) && results.length > 0) {
                     const lat = parseFloat(results[0].lat);
@@ -840,28 +955,18 @@
                     detectedDistanceKm = haversineKm(DELIVERY_CONFIG.origin.lat, DELIVERY_CONFIG.origin.lng, lat, lon);
                     gpsMapLink = `https://www.google.com/maps?q=${lat.toFixed(6)},${lon.toFixed(6)}`;
                     const calc = getDeliveryCalculation(100);
-                    setAddressStatus(
-                        `Auto-checked: ${detectedDistanceKm.toFixed(1)} km • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
-                        'Map',
-                        calc.isFree ? 'ok' : 'charge'
-                    );
+                    setAddressStatus(`Auto-checked: ${detectedDistanceKm.toFixed(1)} km • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`, 'Map', calc.isFree ? 'ok' : 'charge');
                     updateCartUI();
                     return;
                 }
-            } catch (_) {
-                // Fall through to offline locality match
-            }
+            } catch (_) {}
 
             if (matchedKey) {
                 const coords = AHMEDABAD_LOCALITIES[matchedKey];
                 detectedDistanceKm = haversineKm(DELIVERY_CONFIG.origin.lat, DELIVERY_CONFIG.origin.lng, coords.lat, coords.lng);
                 gpsMapLink = `https://www.google.com/maps?q=${coords.lat},${coords.lng}`;
                 const calc = getDeliveryCalculation(100);
-                setAddressStatus(
-                    `Matched ${matchedKey} (${detectedDistanceKm.toFixed(1)} km) • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
-                    'Area',
-                    calc.isFree ? 'ok' : 'charge'
-                );
+                setAddressStatus(`Matched ${matchedKey} (${detectedDistanceKm.toFixed(1)} km) • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`, 'Area', calc.isFree ? 'ok' : 'charge');
             } else {
                 detectedDistanceKm = null;
                 setAddressStatus('Address not found — assuming free ≤ 3 km', 'Manual', 'ok');
@@ -886,7 +991,6 @@
                 const meta = sectionMeta[catKey];
                 const items = menuData.filter(i => i.category === catKey);
                 const isCombo = catKey === 'combos';
-
                 const headerAccent = meta.color === 'citrus'
                     ? 'text-orange-700 border-orange-200 bg-orange-50'
                     : meta.color === 'gold'
@@ -904,7 +1008,6 @@
                             </div>
                             <span class="px-3.5 py-1 rounded-full border text-xs font-bold uppercase tracking-widest ${headerAccent}">${meta.tag}</span>
                         </div>
-
                         <div class="grid ${isCombo ? 'grid-cols-1 md:grid-cols-3 gap-6' : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5'} perspective-1200">
                             ${items.map(item => cardTemplate(item, isCombo)).join('')}
                         </div>
@@ -923,33 +1026,97 @@
             const hoverBorder = item.category === 'fruits' ? 'hover:border-orange-400' : item.category === 'combos' ? 'hover:border-amber-500' : 'hover:border-emerald-500';
 
             const actionControl = qty === 0
-                ? `<button onclick="addToCart('${item.id}')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-600 border border-emerald-300 text-emerald-700 hover:text-white font-bold text-sm uppercase tracking-wider active:scale-95 transition flex items-center justify-center gap-1.5">
+                ? `<button type="button" onclick="addToCart('${item.id}')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-600 border border-emerald-300 text-emerald-700 hover:text-white font-bold text-sm uppercase tracking-wider active:scale-95 transition flex items-center justify-center gap-1.5">
                         <i data-lucide="plus" class="w-4 h-4 stroke-[3]"></i> Add
                    </button>`
                 : `<div class="w-full flex items-center justify-between bg-slate-100 rounded-xl p-1 border border-amber-400">
-                        <button onclick="changeQty('${item.id}', -1)" class="w-9 h-8 rounded-lg bg-white hover:bg-orange-500 hover:text-white text-slate-800 font-black transition flex items-center justify-center shadow-sm">-</button>
+                        <button type="button" onclick="changeQty('${item.id}', -1)" class="w-9 h-8 rounded-lg bg-white hover:bg-orange-500 hover:text-white text-slate-800 font-black transition flex items-center justify-center shadow-sm">-</button>
                         <span class="font-display font-bold text-base text-slate-900">${qty} in cart</span>
-                        <button onclick="changeQty('${item.id}', 1)" class="w-9 h-8 rounded-lg bg-white hover:bg-emerald-600 hover:text-white text-slate-800 font-black transition flex items-center justify-center shadow-sm">+</button>
+                        <button type="button" onclick="changeQty('${item.id}', 1)" class="w-9 h-8 rounded-lg bg-white hover:bg-emerald-600 hover:text-white text-slate-800 font-black transition flex items-center justify-center shadow-sm">+</button>
                    </div>`;
 
             return `
                 <article class="tilt-card relative rounded-3xl glass ${isCombo ? 'p-6 border-amber-300' : 'p-5'} ${hoverBorder} flex flex-col justify-between overflow-hidden group">
                     <div class="tilt-glare"></div>
                     ${item.ribbon ? `<span class="absolute top-4 -right-9 rotate-45 bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-display font-bold text-[11px] uppercase tracking-widest px-10 py-1 shadow">${item.ribbon}</span>` : ''}
-                    <div class="tilt-inner flex items-start justify-between gap-3 mb-5">
-                        <div class="${isCombo ? 'w-16 h-16 text-4xl' : 'w-14 h-14 text-3xl'} rounded-full bg-slate-50 border ${ringColor} flex items-center justify-center group-hover:scale-110 transition-transform">${item.emoji}</div>
-                        <span class="px-3.5 py-1.5 rounded-xl font-display font-bold text-xl tracking-wide shadow-sm ${priceColor}">₹${item.price}</span>
-                    </div>
-                    <div class="tilt-inner space-y-2 mb-6">
-                        <h4 class="font-display font-bold ${isCombo ? 'text-2xl' : 'text-xl'} text-slate-900 tracking-wide leading-tight group-hover:text-emerald-700 transition">${item.name}</h4>
-                        <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
-                            <span class="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-amber-700">${item.weight}</span>
-                            <span class="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600">${item.benefit}</span>
+                    <div onclick="openItemDetails('${item.id}')" class="cursor-pointer">
+                        <div class="tilt-inner flex items-start justify-between gap-3 mb-5">
+                            <div class="${isCombo ? 'w-16 h-16 text-4xl' : 'w-14 h-14 text-3xl'} rounded-full bg-slate-50 border ${ringColor} flex items-center justify-center group-hover:scale-110 transition-transform">${item.emoji}</div>
+                            <span class="px-3.5 py-1.5 rounded-xl font-display font-bold text-xl tracking-wide shadow-sm ${priceColor}">₹${item.price}</span>
+                        </div>
+                        <div class="tilt-inner space-y-2 mb-6">
+                            <h4 class="font-display font-bold ${isCombo ? 'text-2xl' : 'text-xl'} text-slate-900 tracking-wide leading-tight group-hover:text-emerald-700 transition">${item.name}</h4>
+                            <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-amber-700">${item.weight}</span>
+                                <span class="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600">${item.benefit}</span>
+                            </div>
                         </div>
                     </div>
                     <div class="tilt-inner">${actionControl}</div>
                 </article>
             `;
+        }
+
+        function openItemDetails(id) {
+            const item = menuData.find(i => i.id === id);
+            if (!item) return;
+
+            document.getElementById('id-category-badge').textContent = sectionMeta[item.category]?.title || item.category;
+            document.getElementById('id-emoji').textContent = item.emoji;
+            document.getElementById('id-name').textContent = item.name;
+            document.getElementById('id-price').textContent = `₹${item.price}`;
+            document.getElementById('id-weight').textContent = item.weight;
+            document.getElementById('id-description').textContent = item.description || item.benefit;
+            document.getElementById('id-cutoff').textContent = item.cutoffNote || 'Morning: 9:00 PM • Evening: 1:00 PM';
+
+            const highlights = item.highlights || [item.benefit];
+            document.getElementById('id-highlights').innerHTML = highlights.map(h =>
+                `<span class="px-2.5 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold">${h}</span>`
+            ).join('');
+
+            renderItemDetailsActions(id);
+
+            document.getElementById('item-details-backdrop').classList.remove('hidden');
+            const modal = document.getElementById('item-details-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function renderItemDetailsActions(id) {
+            const qty = cart[id] || 0;
+            const actionsEl = document.getElementById('id-actions');
+            if (!actionsEl) return;
+
+            if (qty === 0) {
+                actionsEl.innerHTML = `
+                    <button type="button" onclick="addToCart('${id}'); renderItemDetailsActions('${id}');"
+                        class="w-full py-3 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-500 text-white font-display font-bold text-base uppercase tracking-wider shadow-lg shadow-emerald-600/25">
+                        Add to Cart
+                    </button>
+                `;
+            } else {
+                actionsEl.innerHTML = `
+                    <div class="flex items-center gap-3">
+                        <div class="flex items-center justify-between bg-slate-100 rounded-2xl p-1 border border-amber-400 w-36 shrink-0">
+                            <button type="button" onclick="changeQty('${id}', -1); renderItemDetailsActions('${id}');" class="w-9 h-9 rounded-xl bg-white text-slate-900 font-black shadow-sm">-</button>
+                            <span class="font-display font-bold text-base text-slate-900">${qty}</span>
+                            <button type="button" onclick="changeQty('${id}', 1); renderItemDetailsActions('${id}');" class="w-9 h-9 rounded-xl bg-white text-slate-900 font-black shadow-sm">+</button>
+                        </div>
+                        <button type="button" onclick="closeItemDetails(); toggleCart(true);"
+                            class="flex-1 py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-display font-bold text-sm uppercase tracking-wider transition">
+                            View Cart & Pay
+                        </button>
+                    </div>
+                `;
+            }
+        }
+
+        function closeItemDetails() {
+            document.getElementById('item-details-backdrop').classList.add('hidden');
+            const modal = document.getElementById('item-details-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
         }
 
         function setFilter(cat) {
@@ -1041,10 +1208,10 @@
             const container = document.getElementById('cart-items-container');
             if (keys.length === 0) {
                 container.innerHTML = `
-                    <div class="h-full flex flex-col items-center justify-center text-center py-16">
-                        <i data-lucide="shopping-bag" class="w-12 h-12 text-slate-300 mb-3"></i>
-                        <p class="font-display font-bold text-xl text-slate-900">Cart is Empty</p>
-                        <p class="text-xs text-slate-500 mt-1">Add fresh sprouts, fruits, or gym combos!</p>
+                    <div class="h-full flex flex-col items-center justify-center text-center py-10">
+                        <i data-lucide="shopping-bag" class="w-10 h-10 text-slate-300 mb-2"></i>
+                        <p class="font-display font-bold text-lg text-slate-900">Cart is Empty</p>
+                        <p class="text-xs text-slate-500 mt-0.5">Add fresh sprouts, fruits, or gym combos!</p>
                     </div>
                 `;
                 lucide.createIcons();
@@ -1056,19 +1223,19 @@
                 const qty = cart[id];
                 const sub = item.price * qty;
                 return `
-                    <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
-                        <div class="flex items-center gap-3 min-w-0">
-                            <span class="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-2xl shrink-0">${item.emoji}</span>
+                    <div class="flex items-center justify-between gap-2.5 p-2.5 rounded-2xl bg-slate-50 border border-slate-200">
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <span class="w-9 h-9 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-xl shrink-0">${item.emoji}</span>
                             <div class="min-w-0">
-                                <h4 class="font-bold text-sm text-slate-900 truncate">${item.name}</h4>
-                                <p class="text-xs text-emerald-700 font-semibold">₹${item.price} × ${qty} = ₹${sub}</p>
+                                <h4 class="font-bold text-xs sm:text-sm text-slate-900 truncate">${item.name}</h4>
+                                <p class="text-[11px] text-emerald-700 font-semibold">₹${item.price} × ${qty} = ₹${sub}</p>
                             </div>
                         </div>
-                        <div class="flex items-center gap-1.5 shrink-0">
-                            <button onclick="changeQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-white hover:bg-orange-500 hover:text-white border border-slate-200 text-slate-800 font-bold transition">-</button>
-                            <span class="w-5 text-center text-sm font-bold text-slate-900">${qty}</span>
-                            <button onclick="changeQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-white hover:bg-emerald-600 hover:text-white border border-slate-200 text-slate-800 font-bold transition">+</button>
-                            <button onclick="removeItem('${id}')" class="ml-1 w-7 h-7 rounded-lg bg-rose-50 hover:bg-rose-500 text-rose-600 hover:text-white transition flex items-center justify-center">
+                        <div class="flex items-center gap-1 shrink-0">
+                            <button type="button" onclick="changeQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-white hover:bg-orange-500 hover:text-white border border-slate-200 text-slate-800 font-bold text-sm transition">-</button>
+                            <span class="w-5 text-center text-xs font-bold text-slate-900">${qty}</span>
+                            <button type="button" onclick="changeQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-white hover:bg-emerald-600 hover:text-white border border-slate-200 text-slate-800 font-bold text-sm transition">+</button>
+                            <button type="button" onclick="removeItem('${id}')" class="ml-0.5 w-7 h-7 rounded-lg bg-rose-50 hover:bg-rose-500 text-rose-600 hover:text-white transition flex items-center justify-center">
                                 <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
                             </button>
                         </div>
@@ -1081,6 +1248,235 @@
         function toggleCart(open) {
             document.getElementById('cart-backdrop').classList.toggle('hidden', !open);
             document.getElementById('cart-drawer').classList.toggle('translate-x-full', !open);
+            if (open) {
+                checkLastOrderButton();
+                updateIstCutoffStatus();
+            }
+        }
+
+        function setFieldError(inputId, errorId, message) {
+            const input = document.getElementById(inputId);
+            const err = document.getElementById(errorId);
+            if (input) {
+                input.classList.remove('border-slate-300', 'focus:border-emerald-500');
+                input.classList.add('border-rose-500', 'focus:border-rose-500');
+            }
+            if (err) {
+                err.textContent = message;
+                err.classList.remove('hidden');
+            }
+        }
+
+        function clearFieldError(inputId, errorId) {
+            const input = document.getElementById(inputId);
+            const err = document.getElementById(errorId);
+            if (input) {
+                input.classList.remove('border-rose-500');
+                input.classList.add('border-slate-300', 'focus:border-emerald-500');
+            }
+            if (err) {
+                err.textContent = '';
+                err.classList.add('hidden');
+            }
+            document.getElementById('form-error-banner')?.classList.add('hidden');
+        }
+
+        function validateOrderForm() {
+            const errors = [];
+            let firstInvalidEl = null;
+
+            const nameEl = document.getElementById('customer-name');
+            const timeEl = document.getElementById('delivery-time');
+            const addrEl = document.getElementById('delivery-location');
+
+            if (!Object.keys(cart).length) errors.push('Your cart is empty.');
+            if (nameEl.value.trim().length < 2) {
+                setFieldError('customer-name', 'name-error', 'Enter your name');
+                errors.push('Name is required.');
+                if (!firstInvalidEl) firstInvalidEl = nameEl;
+            }
+            if (!timeEl.value.trim()) {
+                setFieldError('delivery-time', 'time-error', 'Select delivery time');
+                errors.push('Delivery time is required.');
+                if (!firstInvalidEl) firstInvalidEl = timeEl;
+            }
+            if (addrEl.value.trim().length < 6) {
+                setFieldError('delivery-location', 'address-error', 'Enter full delivery address');
+                errors.push('Delivery address is required.');
+                if (!firstInvalidEl) firstInvalidEl = addrEl;
+            }
+
+            const banner = document.getElementById('form-error-banner');
+            if (errors.length > 0) {
+                banner.textContent = errors[0];
+                banner.classList.remove('hidden');
+                showToast(errors[0]);
+                if (firstInvalidEl) firstInvalidEl.focus();
+                return false;
+            }
+
+            banner.classList.add('hidden');
+            return true;
+        }
+
+        function buildOrderTotals() {
+            const keys = Object.keys(cart);
+            let subtotal = 0;
+            keys.forEach(id => {
+                const item = menuData.find(i => i.id === id);
+                subtotal += item.price * cart[id];
+            });
+            const delivery = getDeliveryCalculation(subtotal);
+            return { keys, subtotal, delivery, grandTotal: subtotal + delivery.charge };
+        }
+
+        function startOrderPaymentFlow() {
+            const ctx = buildOrderTotals();
+            if (!validateOrderForm()) return;
+
+            pendingOrderContext = {
+                ...ctx,
+                orderId: 'KF-' + Math.floor(1000 + Math.random() * 9000),
+                customerName: document.getElementById('customer-name').value.trim(),
+                deliveryTime: document.getElementById('delivery-time').value,
+                locationInput: document.getElementById('delivery-location').value.trim()
+            };
+
+            openPaymentModal(pendingOrderContext);
+        }
+
+        function openPaymentModal(ctx) {
+            const upiParams = new URLSearchParams({
+                pa: PAYMENT_CONFIG.upiId,
+                pn: 'K&F FUEL',
+                am: String(ctx.grandTotal),
+                cu: 'INR',
+                tn: `${ctx.orderId} - ${ctx.customerName}`
+            });
+            const upiUrl = `upi://pay?${upiParams.toString()}`;
+
+            document.getElementById('pm-order-subtitle').textContent = `Order Ref: ${ctx.orderId}`;
+            document.getElementById('pm-order-id').textContent = ctx.orderId;
+            document.getElementById('pm-grand-total').textContent = `₹${ctx.grandTotal}`;
+            document.getElementById('pm-upi-id').textContent = PAYMENT_CONFIG.upiId;
+            document.getElementById('pm-upi-intent-link').href = upiUrl;
+            document.getElementById('pm-utr-input').value = '';
+            document.getElementById('pm-change-note').value = '';
+            document.getElementById('pm-method-select').value = 'full_payment';
+            document.getElementById('pm-qr-img').src = `https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=${encodeURIComponent(upiUrl)}`;
+
+            syncPaymentModalMode();
+
+            document.getElementById('payment-modal-backdrop').classList.remove('hidden');
+            const modal = document.getElementById('payment-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            lucide.createIcons();
+        }
+
+        function syncPaymentModalMode() {
+            if (!pendingOrderContext) return;
+            const method = document.getElementById('pm-method-select').value;
+            const isFullPayment = method === 'full_payment';
+
+            document.getElementById('pm-upi-section').classList.toggle('hidden', !isFullPayment);
+            document.getElementById('pm-cash-section').classList.toggle('hidden', isFullPayment);
+            document.getElementById('pm-due-label').textContent = isFullPayment ? 'Full UPI Due Now' : 'Cash on Hand Due';
+            document.getElementById('pm-due-amount').textContent = `₹${pendingOrderContext.grandTotal}`;
+            document.getElementById('pm-confirm-label').textContent = isFullPayment
+                ? 'I Paid Full Amount — Send Order'
+                : 'Confirm Cash on Hand — Send Order';
+        }
+
+        function closePaymentModal() {
+            document.getElementById('payment-modal-backdrop').classList.add('hidden');
+            const modal = document.getElementById('payment-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function confirmPaymentAndSendOrder() {
+            if (!pendingOrderContext) return;
+            const method = document.getElementById('pm-method-select').value;
+            const isFullPayment = method === 'full_payment';
+            const utrRef = isFullPayment ? document.getElementById('pm-utr-input').value.trim() : '';
+            const changeNote = !isFullPayment ? document.getElementById('pm-change-note').value.trim() : '';
+
+            if (isFullPayment && !/^\d{12}$/.test(utrRef)) {
+                showToast('Enter a valid 12-digit UPI UTR / Ref number');
+                document.getElementById('pm-utr-input').focus();
+                return;
+            }
+
+            closePaymentModal();
+            dispatchWhatsAppOrder(pendingOrderContext, {
+                method,
+                label: isFullPayment ? 'Full Payment (100% UPI / QR)' : 'Cash on Hand (Pay on Delivery)',
+                status: isFullPayment ? 'FULL_PAYMENT_CLAIMED' : 'CASH_ON_HAND_PENDING',
+                amountPaid: isFullPayment ? pendingOrderContext.grandTotal : 0,
+                utrRef,
+                changeNote
+            });
+        }
+
+        function dispatchWhatsAppOrder(ctx, paymentReceipt) {
+            try {
+                localStorage.setItem(LAST_ORDER_KEY, JSON.stringify({
+                    cart: { ...cart },
+                    customerName: ctx.customerName,
+                    deliveryTime: ctx.deliveryTime,
+                    locationInput: ctx.locationInput
+                }));
+            } catch (_) {}
+
+            let msg = `Hello *K&F — Gym Special Diet Menu*! 💪\n`;
+            msg += `*Order ID:* ${ctx.orderId}\n`;
+            msg += `*Name:* ${ctx.customerName}\n`;
+            msg += `*Delivery Time:* ${ctx.deliveryTime}\n`;
+            msg += `Here is my order:\n\n`;
+
+            ctx.keys.forEach(id => {
+                const item = menuData.find(i => i.id === id);
+                const qty = cart[id];
+                msg += `• ${item.name} (${item.weight}) × ${qty} = ₹${item.price * qty}\n`;
+            });
+
+            msg += `\n*Subtotal:* ₹${ctx.subtotal}`;
+            msg += `\n*Delivery (${ctx.delivery.distanceKm > 0 ? ctx.delivery.distanceKm.toFixed(1) + ' km from Jivrajpark' : '≤ 3 km'}):* ${ctx.delivery.isFree ? 'FREE' : '₹' + ctx.delivery.charge}`;
+            msg += `\n*Total Amount: ₹${ctx.grandTotal}*`;
+            msg += `\n\n*Payment Mode:* ${paymentReceipt.label}`;
+            msg += `\n*Payment Status:* ${paymentReceipt.status}`;
+            if (paymentReceipt.method === 'full_payment') {
+                msg += `\n*Paid via UPI (${PAYMENT_CONFIG.upiId}):* ₹${paymentReceipt.amountPaid}`;
+                if (paymentReceipt.utrRef) msg += `\n*UTR / Ref:* ${paymentReceipt.utrRef}`;
+            } else if (paymentReceipt.changeNote) {
+                msg += `\n*Rider Note:* ${paymentReceipt.changeNote}`;
+            }
+            msg += `\n\n*Delivery Location:*\n${ctx.locationInput}`;
+            if (gpsMapLink) msg += `\nMap Link: ${gpsMapLink}`;
+            msg += `\n\nPlease confirm availability & delivery time.`;
+
+            cart = {};
+            pendingOrderContext = null;
+            updateCartUI();
+            renderMenu();
+            checkLastOrderButton();
+            toggleCart(false);
+            showToast(paymentReceipt.method === 'full_payment'
+                ? 'Full payment recorded — opening WhatsApp order!'
+                : 'Cash on Hand selected — opening WhatsApp order!');
+
+            window.open(`https://wa.me/917984274657?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        function copyUpiId() {
+            const temp = document.createElement('textarea');
+            temp.value = PAYMENT_CONFIG.upiId;
+            document.body.appendChild(temp);
+            temp.select();
+            document.execCommand('copy');
+            document.body.removeChild(temp);
+            showToast(`Copied UPI: ${PAYMENT_CONFIG.upiId}`);
         }
 
         function detectLocation() {
@@ -1106,12 +1502,9 @@
                     if (!input.value.trim()) {
                         input.value = `Live GPS Pin (${detectedDistanceKm.toFixed(1)} km): ${lat.toFixed(6)}, ${lng.toFixed(6)}`;
                     }
+                    clearFieldError('delivery-location', 'address-error');
                     const calc = getDeliveryCalculation(100);
-                    setAddressStatus(
-                        `GPS: ${detectedDistanceKm.toFixed(1)} km from Jivrajpark • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
-                        'GPS',
-                        calc.isFree ? 'ok' : 'charge'
-                    );
+                    setAddressStatus(`GPS: ${detectedDistanceKm.toFixed(1)} km from Jivrajpark • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`, 'GPS', calc.isFree ? 'ok' : 'charge');
                     updateCartUI();
                     showToast(detectedDistanceKm <= DELIVERY_CONFIG.freeRadiusKm ? 'Within 3 km — FREE delivery!' : `Distance ${detectedDistanceKm.toFixed(1)} km — delivery charge applied`);
                     btn.disabled = false;
@@ -1126,44 +1519,6 @@
                 },
                 { enableHighAccuracy: true, timeout: 10000 }
             );
-        }
-
-        function sendWhatsAppOrder() {
-            const keys = Object.keys(cart);
-            if (!keys.length) { showToast('Add items to your cart first!'); return; }
-
-            const customerName = document.getElementById('customer-name').value.trim();
-            const deliveryTime = document.getElementById('delivery-time').value;
-            const locationInput = document.getElementById('delivery-location').value.trim();
-            let msg = `Hello *K&F — Gym Special Diet Menu*! 💪\n`;
-            if (customerName) msg += `*Name:* ${customerName}\n`;
-            msg += `*Delivery Time:* ${deliveryTime}\n`;
-            msg += `Here is my order:\n\n`;
-            let subtotal = 0;
-
-            keys.forEach(id => {
-                const item = menuData.find(i => i.id === id);
-                const qty = cart[id];
-                const sub = item.price * qty;
-                subtotal += sub;
-                msg += `• ${item.name} (${item.weight}) × ${qty} = ₹${sub}\n`;
-            });
-
-            const delivery = getDeliveryCalculation(subtotal);
-            const grandTotal = subtotal + delivery.charge;
-
-            msg += `\n*Subtotal:* ₹${subtotal}`;
-            msg += `\n*Delivery (${delivery.distanceKm > 0 ? delivery.distanceKm.toFixed(1) + ' km from Jivrajpark' : '≤ 3 km'}):* ${delivery.isFree ? 'FREE' : '₹' + delivery.charge}`;
-            msg += `\n*Total Amount: ₹${grandTotal}*`;
-
-            if (locationInput || gpsMapLink) {
-                msg += `\n\n*Delivery Location:*`;
-                if (locationInput) msg += `\n${locationInput}`;
-                if (gpsMapLink) msg += `\nMap Link: ${gpsMapLink}`;
-            }
-
-            msg += `\n\nPlease confirm availability & delivery time.`;
-            window.open(`https://wa.me/917984274657?text=${encodeURIComponent(msg)}`, '_blank');
         }
 
         function copyPhone(num) {
@@ -1256,6 +1611,8 @@
         window.onload = () => {
             renderMenu();
             updateCartUI();
+            updateIstCutoffStatus();
+            checkLastOrderButton();
             lucide.createIcons();
             initThree();
         };
