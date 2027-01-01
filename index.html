@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="assets/kf-logo.png">
-    <meta name="theme-color" content="#07160e">
+    <meta name="theme-color" content="#ffffff">
     <title>K&F — Gym Special Diet Menu | Eat Healthy • Stay Fit • Be Strong</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -30,15 +30,15 @@
                         },
                         colors: {
                             obsidian: {
-                                950: '#040d08',
-                                900: '#07160e',
-                                800: '#0a1f14',
-                                700: '#103120',
+                                950: '#ffffff',
+                                900: '#f8fafc',
+                                800: '#f1f5f9',
+                                700: '#e2e8f0',
                             },
                             neon: {
-                                400: '#4ade80',
-                                500: '#22c55e',
-                                600: '#16a34a',
+                                400: '#22c55e',
+                                500: '#16a34a',
+                                600: '#15803d',
                             },
                             citrus: {
                                 400: '#fb923c',
@@ -46,9 +46,9 @@
                                 600: '#ea580c',
                             },
                             gold: {
-                                400: '#fde047',
-                                500: '#facc15',
-                                600: '#eab308',
+                                400: '#facc15',
+                                500: '#eab308',
+                                600: '#ca8a04',
                             }
                         }
                     }
@@ -58,39 +58,36 @@
     </script>
     <style>
         body {
-            background: radial-gradient(circle at 50% 0%, #0d2b1b 0%, #040d08 55%, #020805 100%);
-            color: #f8fafc;
+            background: radial-gradient(circle at 50% 0%, #ecfdf5 0%, #ffffff 52%, #f8fafc 100%);
+            color: #0f172a;
             overflow-x: hidden;
         }
 
-        /* Subtle Grain Overlay */
         .grain-overlay {
             position: fixed;
             inset: 0;
             pointer-events: none;
             z-index: 1;
-            opacity: 0.035;
-            background-image: radial-gradient(#ffffff 0.7px, transparent 0.7px);
+            opacity: 0.03;
+            background-image: radial-gradient(#0f172a 0.7px, transparent 0.7px);
             background-size: 16px 16px;
         }
 
-        /* Multi-layered Glassmorphism */
         .glass {
-            background: linear-gradient(145deg, rgba(16, 49, 32, 0.55), rgba(4, 13, 8, 0.72));
-            backdrop-filter: blur(18px);
-            -webkit-backdrop-filter: blur(18px);
-            border: 1px solid rgba(74, 222, 128, 0.14);
-            box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.75);
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.9), rgba(248, 250, 252, 0.85));
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(22, 163, 74, 0.16);
+            box-shadow: 0 18px 40px -22px rgba(15, 23, 42, 0.16);
         }
 
         .glass-strong {
-            background: rgba(7, 22, 14, 0.85);
-            backdrop-filter: blur(22px);
-            -webkit-backdrop-filter: blur(22px);
-            border: 1px solid rgba(250, 204, 21, 0.22);
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(15, 23, 42, 0.08);
         }
 
-        /* 3D Perspective & Tilt */
         .perspective-1200 {
             perspective: 1200px;
         }
@@ -118,7 +115,6 @@
             opacity: 1;
         }
 
-        /* 3D Hero Emblem */
         @keyframes floatEmblem {
 
             0%,
@@ -140,13 +136,13 @@
 
             0%,
             100% {
-                opacity: 0.4;
+                opacity: 0.35;
                 transform: scale(1);
             }
 
             50% {
-                opacity: 0.75;
-                transform: scale(1.1);
+                opacity: 0.65;
+                transform: scale(1.08);
             }
         }
 
@@ -154,7 +150,6 @@
             animation: pulseOrb 5s ease-in-out infinite;
         }
 
-        /* Infinite Marquee Ticker */
         @keyframes marquee {
             0% {
                 transform: translateX(0%);
@@ -175,33 +170,30 @@
             animation-play-state: paused;
         }
 
-        /* Filter Pill Active State */
         .filter-pill.active {
             background: linear-gradient(135deg, #facc15 0%, #f97316 100%);
-            color: #040d08;
-            border-color: #fde047;
-            box-shadow: 0 0 24px rgba(249, 115, 22, 0.45);
+            color: #0f172a;
+            border-color: #eab308;
+            box-shadow: 0 8px 22px rgba(249, 115, 22, 0.28);
         }
 
-        /* Custom Scrollbar */
         ::-webkit-scrollbar {
             width: 8px;
         }
 
         ::-webkit-scrollbar-track {
-            background: #040d08;
+            background: #f1f5f9;
         }
 
         ::-webkit-scrollbar-thumb {
-            background: #164d32;
+            background: #86efac;
             border-radius: 9999px;
         }
 
         ::-webkit-scrollbar-thumb:hover {
-            background: #22c55e;
+            background: #16a34a;
         }
 
-        /* Toast */
         @keyframes toastIn {
             from {
                 opacity: 0;
@@ -220,52 +212,49 @@
     </style>
 </head>
 
-<body class="font-sans antialiased selection:bg-gold-500 selection:text-obsidian-950">
+<body class="font-sans antialiased selection:bg-gold-400 selection:text-slate-900">
 
-    <!-- Three.js Interactive 3D Background -->
     <canvas id="bg-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
     <div class="grain-overlay"></div>
 
-    <!-- Ambient Glowing Orbs -->
     <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
-        <div class="absolute -top-44 -left-44 w-[520px] h-[520px] rounded-full bg-neon-500/20 blur-[140px] animate-orb">
+        <div
+            class="absolute -top-44 -left-44 w-[520px] h-[520px] rounded-full bg-emerald-300/30 blur-[140px] animate-orb">
         </div>
-        <div class="absolute top-1/4 -right-40 w-[460px] h-[460px] rounded-full bg-citrus-500/15 blur-[140px]"></div>
-        <div class="absolute bottom-10 left-1/3 w-[520px] h-[420px] rounded-full bg-gold-500/10 blur-[150px]"></div>
+        <div class="absolute top-1/4 -right-40 w-[460px] h-[460px] rounded-full bg-orange-200/40 blur-[140px]"></div>
+        <div class="absolute bottom-10 left-1/3 w-[520px] h-[420px] rounded-full bg-amber-200/35 blur-[150px]"></div>
     </div>
 
     <!-- Top Navigation Bar -->
-    <header class="sticky top-0 z-40 glass-strong border-b border-neon-400/15">
+    <header class="sticky top-0 z-40 glass-strong border-b border-slate-200/80 shadow-sm">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
-            <!-- Brand -->
             <a href="#" class="flex items-center gap-3 group">
                 <div
-                    class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full overflow-hidden ring-1 ring-neon-400/30 shadow-lg shadow-neon-500/20 group-hover:scale-105 transition-transform bg-obsidian-950">
+                    class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full overflow-hidden ring-2 ring-emerald-500/30 shadow-md group-hover:scale-105 transition-transform bg-emerald-950">
                     <img src="assets/kf-logo.png" alt="K&F logo" class="w-full h-full object-contain">
                 </div>
                 <div>
-                    <span class="font-display font-bold text-xl tracking-wider text-white block leading-none">
-                        K&F <span class="text-neon-400">FUEL</span>
+                    <span class="font-display font-bold text-xl tracking-wider text-slate-900 block leading-none">
+                        K&F <span class="text-emerald-600">FUEL</span>
                     </span>
-                    <span class="text-[10px] font-semibold text-gold-400/90 tracking-[0.18em] uppercase">Gym Special
-                        Diet Menu</span>
+                    <span class="text-[10px] font-bold text-amber-600 tracking-[0.18em] uppercase">Gym Special Diet
+                        Menu</span>
                 </div>
             </a>
 
-            <!-- Desktop Links -->
-            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-300">
-                <a href="#menu" class="hover:text-neon-400 transition">Menu</a>
-                <a href="#combos" onclick="setFilter('combos')" class="hover:text-gold-400 transition">Combos</a>
-                <a href="#contact" class="hover:text-citrus-400 transition">Contact & Orders</a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-600">
+                <a href="#preorder" class="hover:text-amber-600 transition">Pre-Order</a>
+                <a href="#menu" class="hover:text-emerald-600 transition">Menu</a>
+                <a href="#combos" onclick="setFilter('combos')" class="hover:text-amber-600 transition">Combos</a>
+                <a href="#contact" class="hover:text-orange-600 transition">Contact & Orders</a>
             </nav>
 
-            <!-- Cart Trigger -->
             <button onclick="toggleCart(true)"
-                class="flex items-center gap-2.5 px-4 py-2 sm:py-2.5 rounded-full bg-gradient-to-r from-neon-500 to-neon-400 hover:brightness-110 text-obsidian-950 font-bold text-sm shadow-lg shadow-neon-500/30 active:scale-95 transition">
+                class="flex items-center gap-2.5 px-4 py-2 sm:py-2.5 rounded-full bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 text-white font-bold text-sm shadow-lg shadow-emerald-600/25 active:scale-95 transition">
                 <i data-lucide="shopping-bag" class="w-4 h-4 stroke-[2.5]"></i>
                 <span class="hidden sm:inline">Cart</span>
                 <span id="nav-cart-count"
-                    class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-obsidian-950 text-neon-400 text-xs font-extrabold">0</span>
+                    class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-white text-emerald-700 text-xs font-extrabold">0</span>
             </button>
         </div>
     </header>
@@ -277,61 +266,61 @@
             class="relative min-h-[calc(100vh-5rem)] flex items-center py-12 sm:py-16 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
             <div class="w-full grid lg:grid-cols-12 gap-12 items-center">
 
-                <!-- Left Copy -->
                 <div class="lg:col-span-7 text-center lg:text-left space-y-6">
                     <div
-                        class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass border border-neon-400/30 text-neon-400 text-xs sm:text-sm font-bold tracking-wider uppercase">
-                        <span class="w-2 h-2 rounded-full bg-neon-400 animate-ping"></span>
+                        class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass border border-emerald-500/30 text-emerald-700 text-xs sm:text-sm font-bold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span>
                         <span>Eat Healthy • Stay Fit • Be Strong</span>
                     </div>
 
                     <h1
-                        class="font-display font-bold text-5xl sm:text-7xl xl:text-[5.5rem] uppercase tracking-tight leading-[0.95] text-white">
+                        class="font-display font-bold text-5xl sm:text-7xl xl:text-[5.5rem] uppercase tracking-tight leading-[0.95] text-slate-900">
                         Fuel Your Gains.<br>
                         <span
-                            class="text-transparent bg-clip-text bg-gradient-to-r from-neon-400 via-gold-400 to-citrus-500">
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-emerald-600 via-amber-500 to-orange-500">
                             Fresh Daily.
                         </span>
                     </h1>
 
-                    <p class="text-base sm:text-lg text-slate-300 max-w-xl mx-auto lg:mx-0 font-medium leading-relaxed">
+                    <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 font-medium leading-relaxed">
                         Premium high-protein sprouts, natural energy fruit bowls, and macro-balanced 4-compartment gym
                         combo boxes crafted fresh for athletes & fitness lovers.
                     </p>
 
-                    <!-- CTAs -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
                         <a href="#menu"
-                            class="px-8 py-4 rounded-2xl bg-gradient-to-r from-gold-500 via-gold-400 to-citrus-500 hover:brightness-110 text-obsidian-950 font-display font-bold text-lg uppercase tracking-wider shadow-xl shadow-citrus-500/25 active:scale-95 transition flex items-center gap-2">
+                            class="px-8 py-4 rounded-2xl bg-gradient-to-r from-amber-400 via-gold-400 to-orange-500 hover:brightness-105 text-slate-950 font-display font-bold text-lg uppercase tracking-wider shadow-xl shadow-orange-500/20 active:scale-95 transition flex items-center gap-2">
                             <span>Explore Menu</span>
                             <i data-lucide="arrow-down-right" class="w-5 h-5 stroke-[2.5]"></i>
                         </a>
                         <a href="https://wa.me/917984274657?text=Hi%20K%26F!%20I%20want%20to%20order%20from%20the%20Gym%20Special%20Diet%20Menu."
                             target="_blank"
-                            class="px-8 py-4 rounded-2xl glass hover:bg-obsidian-700/70 border border-neon-400/35 text-white font-display font-bold text-lg uppercase tracking-wider active:scale-95 transition flex items-center gap-2.5">
-                            <i data-lucide="message-circle" class="w-5 h-5 text-neon-400"></i>
+                            class="px-8 py-4 rounded-2xl glass hover:bg-emerald-50 border border-emerald-500/35 text-slate-900 font-display font-bold text-lg uppercase tracking-wider active:scale-95 transition flex items-center gap-2.5">
+                            <i data-lucide="message-circle" class="w-5 h-5 text-emerald-600"></i>
                             <span>Order on WhatsApp</span>
                         </a>
                     </div>
 
-                    <!-- Trust Strip / Micro-Stats -->
                     <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 max-w-2xl mx-auto lg:mx-0">
                         <div class="glass rounded-2xl px-3 py-3 text-center">
-                            <i data-lucide="dumbbell" class="w-4 h-4 text-neon-400 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-white uppercase tracking-wide block">High Protein</span>
+                            <i data-lucide="dumbbell" class="w-4 h-4 text-emerald-600 mx-auto mb-1"></i>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">High
+                                Protein</span>
                         </div>
                         <div class="glass rounded-2xl px-3 py-3 text-center">
-                            <i data-lucide="leaf" class="w-4 h-4 text-gold-400 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-white uppercase tracking-wide block">100% Fresh</span>
+                            <i data-lucide="leaf" class="w-4 h-4 text-amber-600 mx-auto mb-1"></i>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">100%
+                                Fresh</span>
                         </div>
                         <div class="glass rounded-2xl px-3 py-3 text-center">
-                            <i data-lucide="zap" class="w-4 h-4 text-citrus-400 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-white uppercase tracking-wide block">Fast
-                                Delivery</span>
+                            <i data-lucide="truck" class="w-4 h-4 text-orange-600 mx-auto mb-1"></i>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">Free ≤ 3
+                                km</span>
                         </div>
                         <div class="glass rounded-2xl px-3 py-3 text-center">
-                            <i data-lucide="award" class="w-4 h-4 text-neon-400 mx-auto mb-1"></i>
-                            <span class="text-xs font-bold text-white uppercase tracking-wide block">Gym Special</span>
+                            <i data-lucide="award" class="w-4 h-4 text-emerald-600 mx-auto mb-1"></i>
+                            <span class="text-xs font-bold text-slate-800 uppercase tracking-wide block">Gym
+                                Special</span>
                         </div>
                     </div>
                 </div>
@@ -339,37 +328,30 @@
                 <!-- Right Centerpiece Rotating 3D K&F Emblem -->
                 <div class="lg:col-span-5 flex justify-center perspective-1200">
                     <div class="relative w-72 h-72 sm:w-[400px] sm:h-[400px] flex items-center justify-center">
-                        <!-- Orbital Rings -->
                         <div
-                            class="absolute inset-0 rounded-full border border-dashed border-gold-400/35 animate-[spin_26s_linear_infinite]">
+                            class="absolute inset-0 rounded-full border border-dashed border-amber-500/40 animate-[spin_26s_linear_infinite]">
                         </div>
                         <div
-                            class="absolute inset-6 rounded-full border-2 border-neon-400/25 animate-[spin_18s_linear_infinite_reverse]">
+                            class="absolute inset-6 rounded-full border-2 border-emerald-500/30 animate-[spin_18s_linear_infinite_reverse]">
                         </div>
                         <div
-                            class="absolute inset-12 rounded-full border border-citrus-500/30 animate-[spin_14s_linear_infinite]">
+                            class="absolute inset-12 rounded-full border border-orange-400/35 animate-[spin_14s_linear_infinite]">
                         </div>
-
-                        <!-- Glowing Core Halo -->
                         <div
-                            class="absolute w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-tr from-neon-500/30 via-gold-500/20 to-citrus-500/30 blur-3xl animate-orb">
+                            class="absolute w-52 h-52 sm:w-64 sm:h-64 rounded-full bg-gradient-to-tr from-emerald-300/40 via-amber-200/35 to-orange-300/35 blur-3xl animate-orb">
                         </div>
 
-                        <!-- Official K&F logo -->
                         <div
                             class="hero-emblem-3d relative w-72 h-72 sm:w-[420px] sm:h-[420px] flex items-center justify-center select-none">
-                            <div
-                                class="absolute inset-5 rounded-full bg-gradient-to-tr from-neon-500/20 via-gold-500/15 to-citrus-500/20 blur-3xl animate-orb">
-                            </div>
                             <img src="assets/white_logo.png" alt="K&F — fresh, healthy gym diet brand logo"
-                                class="relative z-10 w-full h-full object-contain drop-shadow-[0_25px_55px_rgba(0,0,0,0.65)]">
-                            <div class="absolute -bottom-1 -right-2 sm:-right-5 px-4 py-2 rounded-xl bg-gradient-to-r from-citrus-500 to-gold-500 text-obsidian-950 font-display font-bold text-sm uppercase tracking-wider shadow-2xl border-2 border-obsidian-950"
+                                class="relative z-10 w-full h-full object-contain rounded-full bg-emerald-950 p-4 drop-shadow-[0_24px_45px_rgba(15,23,42,0.28)]">
+                            <div class="absolute -bottom-1 -right-2 sm:-right-5 px-4 py-2 rounded-xl bg-gradient-to-r from-orange-500 to-amber-400 text-slate-950 font-display font-bold text-sm uppercase tracking-wider shadow-xl border-2 border-white"
                                 style="transform: translateZ(50px) rotate(-5deg);">
                                 Starts ₹30 Only
                             </div>
-                            <div class="absolute top-3 -left-3 sm:-left-7 px-3.5 py-2 rounded-xl glass border border-neon-400/50 text-neon-400 font-display font-bold text-xs uppercase tracking-widest shadow-2xl"
+                            <div class="absolute top-3 -left-3 sm:-left-7 px-3.5 py-2 rounded-xl glass border border-emerald-500/40 text-emerald-700 font-display font-bold text-xs uppercase tracking-widest shadow-lg"
                                 style="transform: translateZ(40px) rotate(-8deg);">
-                                100% Natural
+                                Free ≤ 3 km
                             </div>
                         </div>
                     </div>
@@ -378,143 +360,190 @@
         </section>
 
         <!-- Infinite Marquee Ticker -->
-        <div class="relative border-y border-neon-400/20 bg-obsidian-900/90 py-3.5 overflow-hidden select-none">
+        <div class="relative border-y border-emerald-500/20 bg-emerald-50/90 py-3.5 overflow-hidden select-none">
             <div
-                class="marquee-track font-display font-semibold text-sm sm:text-base tracking-[0.22em] uppercase text-gold-400">
-                <span class="px-6">PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • NATURAL ENERGY
-                    FRUITS • GYM SPECIAL COMBOS •</span>
-                <span class="px-6">PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • NATURAL ENERGY
-                    FRUITS • GYM SPECIAL COMBOS •</span>
-                <span class="px-6">PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • NATURAL ENERGY
-                    FRUITS • GYM SPECIAL COMBOS •</span>
-                <span class="px-6">PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN SPROUTS • NATURAL ENERGY
-                    FRUITS • GYM SPECIAL COMBOS •</span>
+                class="marquee-track font-display font-semibold text-sm sm:text-base tracking-[0.22em] uppercase text-emerald-900">
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
+                    SPROUTS • GYM SPECIAL COMBOS •</span>
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
+                    SPROUTS • GYM SPECIAL COMBOS •</span>
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
+                    SPROUTS • GYM SPECIAL COMBOS •</span>
+                <span class="px-6">FREE DELIVERY WITHIN 3 KM • PRE-WORKOUT FUEL • POST-WORKOUT RECOVERY • HIGH PROTEIN
+                    SPROUTS • GYM SPECIAL COMBOS •</span>
             </div>
         </div>
 
         <!-- Menu Section -->
         <section id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-28">
-            <!-- Section Title -->
             <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
-                <span class="text-citrus-400 font-bold text-xs uppercase tracking-[0.25em]">Crafted For
+                <span class="text-orange-600 font-bold text-xs uppercase tracking-[0.25em]">Crafted For
                     Performance</span>
-                <h2 class="font-display font-bold text-4xl sm:text-6xl uppercase tracking-tight text-white">
-                    The Power <span class="text-neon-400">Menu</span>
+                <h2 class="font-display font-bold text-4xl sm:text-6xl uppercase tracking-tight text-slate-900">
+                    The Power <span class="text-emerald-600">Menu</span>
                 </h2>
-                <p class="text-slate-400 text-sm sm:text-base">Select your workout fuel below and send your order
+                <p class="text-slate-600 text-sm sm:text-base">Select your workout fuel below and send your order
                     directly on WhatsApp in one tap.</p>
             </div>
 
-            <!-- Floating Sticky Glass Filter Bar -->
-            <div class="sticky top-20 z-30 flex justify-center mb-12">
-                <div class="glass-strong p-1.5 rounded-full flex flex-wrap justify-center gap-1.5 shadow-2xl">
-                    <button onclick="setFilter('all')" data-tab="all"
-                        class="filter-pill active px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-200 border border-transparent transition">
-                        All Items
-                    </button>
-                    <button onclick="setFilter('sprouts')" data-tab="sprouts"
-                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-200 border border-transparent hover:text-neon-400 transition">
-                        Pre & Post-Workout Sprouts
-                    </button>
-                    <button onclick="setFilter('fruits')" data-tab="fruits"
-                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-200 border border-transparent hover:text-citrus-400 transition">
-                        Natural Energy Fruits
-                    </button>
-                    <button onclick="setFilter('combos')" data-tab="combos"
-                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-200 border border-transparent hover:text-gold-400 transition">
-                        Gym Special Combos
-                    </button>
+            <!-- Pre-Order Model Banner (English) -->
+            <div id="preorder"
+                class="mb-10 max-w-4xl mx-auto glass rounded-3xl p-5 sm:p-6 border border-amber-400/50 shadow-[0_12px_32px_-16px_rgba(245,158,11,0.3)]">
+                <div
+                    class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 mb-4 border-b border-slate-200">
+                    <div class="flex items-center gap-2.5">
+                        <div
+                            class="w-9 h-9 rounded-xl bg-amber-100 border border-amber-300 flex items-center justify-center text-amber-700 shrink-0">
+                            <i data-lucide="clock" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-xl uppercase tracking-wide text-slate-900 leading-tight">
+                            Pre-Order Model <span
+                                class="text-emerald-600 text-xs font-sans font-bold tracking-normal ml-1">• Fresh
+                                Daily</span>
+                        </h3>
+                    </div>
+                    <span
+                        class="inline-flex self-start sm:self-auto items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-bold">
+                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                        Free ≤ 3 km • ₹10/km after
+                    </span>
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-3.5">
+                    <div class="flex items-start gap-3 p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700 shrink-0">
+                            <i data-lucide="sunrise" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <span
+                                class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 block mb-0.5">Morning
+                                Breakfast</span>
+                            <p class="text-sm font-semibold text-slate-800 leading-snug">
+                                Order by <span class="text-slate-950 font-extrabold">9:00 PM</span> the previous night
+                                for morning breakfast.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 p-4 rounded-2xl bg-orange-50/75 border border-orange-200">
+                        <div
+                            class="w-10 h-10 rounded-xl bg-orange-100 border border-orange-300 flex items-center justify-center text-orange-700 shrink-0">
+                            <i data-lucide="sunset" class="w-5 h-5"></i>
+                        </div>
+                        <div>
+                            <span
+                                class="text-xs font-extrabold uppercase tracking-wider text-orange-700 block mb-0.5">Evening
+                                Post-Workout</span>
+                            <p class="text-sm font-semibold text-slate-800 leading-snug">
+                                Order by <span class="text-slate-950 font-extrabold">1:00 PM</span> for evening
+                                post-workout.
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Dynamic Menu Container -->
+            <!-- Filter Bar -->
+            <div class="sticky top-20 z-30 flex justify-center mb-12">
+                <div class="glass-strong p-1.5 rounded-full flex flex-wrap justify-center gap-1.5 shadow-lg">
+                    <button onclick="setFilter('all')" data-tab="all"
+                        class="filter-pill active px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent transition">All
+                        Items</button>
+                    <button onclick="setFilter('sprouts')" data-tab="sprouts"
+                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-emerald-700 transition">Pre
+                        & Post-Workout Sprouts</button>
+                    <button onclick="setFilter('fruits')" data-tab="fruits"
+                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-orange-700 transition">Natural
+                        Energy Fruits</button>
+                    <button onclick="setFilter('combos')" data-tab="combos"
+                        class="filter-pill px-4 sm:px-6 py-2.5 rounded-full text-xs sm:text-sm font-bold text-slate-700 border border-transparent hover:text-amber-700 transition">Gym
+                        Special Combos</button>
+                </div>
+            </div>
+
             <div id="menu-container" class="space-y-16"></div>
         </section>
 
-        <!-- Premium Footer / Contact Cards -->
+        <!-- Footer -->
         <footer id="contact"
-            class="relative z-10 border-t border-neon-400/20 bg-obsidian-950/95 pt-16 pb-28 sm:pb-14 px-4 sm:px-6 lg:px-8">
+            class="relative z-10 border-t border-slate-200 bg-slate-50 pt-16 pb-28 sm:pb-14 px-4 sm:px-6 lg:px-8">
             <div class="max-w-7xl mx-auto">
                 <div class="grid md:grid-cols-12 gap-8 items-center mb-12">
                     <div class="md:col-span-5 space-y-4 text-center md:text-left">
                         <div
-                            class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold-500/15 border border-gold-400/30 text-gold-400 text-xs font-bold uppercase tracking-widest">
+                            class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-100 border border-amber-300 text-amber-800 text-xs font-bold uppercase tracking-widest">
                             Orders & Gym Delivery
                         </div>
-                        <h2 class="font-display font-bold text-3xl sm:text-5xl uppercase text-white tracking-tight">
-                            Ready To Order?
-                        </h2>
-                        <p class="text-slate-400 text-sm sm:text-base">
-                            Fresh daily diet bowls & custom fitness combo boxes delivered straight to you.
-                        </p>
-                        <!-- Location Badge & Google Maps Link -->
+                        <h2 class="font-display font-bold text-3xl sm:text-5xl uppercase text-slate-900 tracking-tight">
+                            Ready To Order?</h2>
+                        <p class="text-slate-600 text-sm sm:text-base">Free delivery within 3 km of Jivrajpark. Nominal
+                            per-km charge after 3 km.</p>
                         <div class="pt-1 flex flex-col sm:flex-row items-center md:items-start gap-2.5">
                             <div
-                                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-obsidian-900/90 border border-neon-400/25 text-slate-200 text-xs sm:text-sm font-semibold">
-                                <i data-lucide="map-pin" class="w-4 h-4 text-neon-400 shrink-0"></i>
+                                class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-700 text-xs sm:text-sm font-semibold shadow-sm">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-emerald-600 shrink-0"></i>
                                 <span>Jivrajpark, Ahmedabad, Gujarat 380051</span>
                             </div>
                             <a href="https://www.google.com/maps/search/?api=1&query=Jivrajpark+Ahmedabad+Gujarat+380051"
                                 target="_blank"
-                                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-neon-500/15 hover:bg-neon-500/25 border border-neon-400/40 text-neon-400 text-xs font-bold uppercase tracking-wider transition">
+                                class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-700 text-xs font-bold uppercase tracking-wider transition">
                                 <i data-lucide="navigation" class="w-3.5 h-3.5"></i> Directions
                             </a>
                         </div>
                     </div>
-                    <!-- Two Click-to-Call, WhatsApp & Copy Contact Cards -->
+
                     <div class="md:col-span-7 grid sm:grid-cols-2 gap-4">
-                        <!-- Phone Card 1 -->
-                        <div class="glass rounded-3xl p-5 border border-neon-400/25 space-y-4">
+                        <div class="glass rounded-3xl p-5 border border-emerald-200 space-y-4">
                             <div class="flex items-center gap-3">
                                 <div
-                                    class="w-11 h-11 rounded-2xl bg-neon-500/20 border border-neon-400/40 flex items-center justify-center text-neon-400">
+                                    class="w-11 h-11 rounded-2xl bg-emerald-100 border border-emerald-300 flex items-center justify-center text-emerald-700">
                                     <i data-lucide="phone-call" class="w-5 h-5"></i>
                                 </div>
                                 <div>
                                     <span
-                                        class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Primary
+                                        class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Primary
                                         Order Line</span>
-                                    <span class="font-display font-bold text-2xl text-white tracking-wide">+91 79842
+                                    <span class="font-display font-bold text-2xl text-slate-900 tracking-wide">+91 79842
                                         74657</span>
                                 </div>
                             </div>
                             <div class="flex gap-2">
                                 <a href="https://wa.me/917984274657?text=Hi%20K%26F!%20I%20want%20to%20order%20from%20the%20Gym%20Special%20Diet%20Menu."
                                     target="_blank"
-                                    class="flex-1 py-2.5 rounded-xl bg-[#25D366] hover:brightness-110 text-obsidian-950 font-bold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-1 transition">
+                                    class="flex-1 py-2.5 rounded-xl bg-[#25D366] hover:brightness-105 text-slate-950 font-bold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-1 transition">
                                     <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
                                 </a>
                                 <button onclick="copyPhone('+91 79842 74657')"
-                                    class="px-3 py-2.5 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-neon-400/30 text-neon-400 font-bold text-xs flex items-center justify-center transition"
+                                    class="px-3 py-2.5 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-emerald-700 font-bold text-xs flex items-center justify-center transition"
                                     title="Copy Number">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                                 </button>
                             </div>
                         </div>
 
-                        <!-- Phone Card 2 -->
-                        <div class="glass rounded-3xl p-5 border border-citrus-400/25 space-y-4">
+                        <div class="glass rounded-3xl p-5 border border-orange-200 space-y-4">
                             <div class="flex items-center gap-3">
                                 <div
-                                    class="w-11 h-11 rounded-2xl bg-citrus-500/20 border border-citrus-400/40 flex items-center justify-center text-citrus-400">
+                                    class="w-11 h-11 rounded-2xl bg-orange-100 border border-orange-300 flex items-center justify-center text-orange-700">
                                     <i data-lucide="phone-call" class="w-5 h-5"></i>
                                 </div>
                                 <div>
                                     <span
-                                        class="text-[11px] font-bold uppercase tracking-wider text-slate-400 block">Secondary
+                                        class="text-[11px] font-bold uppercase tracking-wider text-slate-500 block">Secondary
                                         Order Line</span>
-                                    <span class="font-display font-bold text-2xl text-white tracking-wide">+91 72111
+                                    <span class="font-display font-bold text-2xl text-slate-900 tracking-wide">+91 72111
                                         72579</span>
                                 </div>
                             </div>
                             <div class="flex gap-2">
                                 <a href="https://wa.me/917211172579?text=Hi%20K%26F!%20I%20want%20to%20order%20from%20the%20Gym%20Special%20Diet%20Menu."
                                     target="_blank"
-                                    class="flex-1 py-2.5 rounded-xl bg-[#25D366] hover:brightness-110 text-obsidian-950 font-bold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-1 transition">
+                                    class="flex-1 py-2.5 rounded-xl bg-[#25D366] hover:brightness-105 text-slate-950 font-bold text-xs uppercase tracking-wider text-center flex items-center justify-center gap-1 transition">
                                     <i data-lucide="message-circle" class="w-3.5 h-3.5"></i> WhatsApp
                                 </a>
                                 <button onclick="copyPhone('+91 72111 72579')"
-                                    class="px-3 py-2.5 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-citrus-400/30 text-citrus-400 font-bold text-xs flex items-center justify-center transition"
+                                    class="px-3 py-2.5 rounded-xl bg-white hover:bg-slate-100 border border-slate-300 text-orange-700 font-bold text-xs flex items-center justify-center transition"
                                     title="Copy Number">
                                     <i data-lucide="copy" class="w-3.5 h-3.5"></i>
                                 </button>
@@ -523,14 +552,13 @@
                     </div>
                 </div>
 
-                <!-- Bottom Tagline -->
                 <div
-                    class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
-                    <div class="font-display font-bold text-lg sm:text-xl tracking-widest uppercase text-gold-400">
+                    class="pt-8 border-t border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+                    <div class="font-display font-bold text-lg sm:text-xl tracking-widest uppercase text-emerald-700">
                         Eat Healthy • Stay Fit • Be Strong
                     </div>
-                    <p class="text-xs text-slate-400">
-                        Proprietor: <strong class="text-white">Shivkaran Kesharvani</strong> • Jivrajpark, Ahmedabad
+                    <p class="text-xs text-slate-500">
+                        Proprietor: <strong class="text-slate-800">Shivkaran Kesharvani</strong> • Jivrajpark, Ahmedabad
                         380051
                     </p>
                 </div>
@@ -538,29 +566,28 @@
         </footer>
     </main>
 
-    <!-- Floating Quick Contact Buttons (Call Now & WhatsApp Chat) -->
+    <!-- Floating Quick Contact Buttons -->
     <div class="fixed bottom-20 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col gap-3">
         <a href="tel:+917984274657"
-            class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-gold-400 to-citrus-500 text-obsidian-950 shadow-[0_8px_25px_rgba(249,115,22,0.45)] flex items-center justify-center hover:scale-110 active:scale-95 transition"
+            class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 shadow-[0_8px_25px_rgba(249,115,22,0.35)] flex items-center justify-center hover:scale-110 active:scale-95 transition"
             title="Call Now: +91 79842 74657">
             <i data-lucide="phone-call" class="w-5 h-5 sm:w-6 sm:h-6 stroke-[2.5]"></i>
         </a>
         <a href="https://wa.me/917984274657?text=Hi%20K%26F!%20I%20want%20to%20order%20from%20the%20Gym%20Special%20Diet%20Menu."
             target="_blank"
-            class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-obsidian-950 shadow-[0_8px_25px_rgba(37,211,102,0.45)] flex items-center justify-center hover:scale-110 active:scale-95 transition"
+            class="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-[#25D366] text-slate-950 shadow-[0_8px_25px_rgba(37,211,102,0.35)] flex items-center justify-center hover:scale-110 active:scale-95 transition"
             title="WhatsApp Chat">
             <i data-lucide="message-circle" class="w-6 h-6 sm:w-7 sm:h-7 stroke-[2.5]"></i>
         </a>
     </div>
 
-    <!-- Floating Bottom Cart Bar (Appears when cart has items) -->
+    <!-- Floating Bottom Cart Bar -->
     <div id="floating-cart-bar" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-40 w-[92%] max-w-lg">
         <button onclick="toggleCart(true)"
-            class="w-full px-5 py-3.5 rounded-2xl bg-gradient-to-r from-neon-500 via-neon-400 to-gold-400 text-obsidian-950 shadow-[0_15px_40px_rgba(34,197,94,0.45)] flex items-center justify-between font-bold active:scale-[0.98] transition">
+            class="w-full px-5 py-3.5 rounded-2xl bg-gradient-to-r from-emerald-600 via-emerald-500 to-amber-400 text-white shadow-[0_15px_35px_rgba(22,163,74,0.35)] flex items-center justify-between font-bold active:scale-[0.98] transition">
             <div class="flex items-center gap-3">
                 <span id="bar-item-count"
-                    class="px-2.5 py-1 rounded-lg bg-obsidian-950 text-neon-400 text-xs font-extrabold">0
-                    items</span>
+                    class="px-2.5 py-1 rounded-lg bg-white text-emerald-700 text-xs font-extrabold">0 items</span>
                 <span class="font-display font-bold text-lg uppercase tracking-wide" id="bar-subtotal">₹0</span>
             </div>
             <span class="flex items-center gap-1.5 text-sm font-extrabold uppercase tracking-wider">
@@ -571,74 +598,146 @@
 
     <!-- Slide-Over Cart Drawer -->
     <div id="cart-backdrop" onclick="toggleCart(false)"
-        class="fixed inset-0 bg-black/70 backdrop-blur-sm z-50 hidden"></div>
+        class="fixed inset-0 bg-slate-950/40 backdrop-blur-sm z-50 hidden"></div>
     <aside id="cart-drawer"
-        class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-obsidian-900 border-l border-gold-400/25 z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col shadow-2xl">
-        <div class="px-6 py-5 border-b border-white/10 bg-obsidian-950/80 flex items-center justify-between">
+        class="fixed top-0 right-0 bottom-0 w-full max-w-md bg-white border-l border-slate-200 z-50 transform translate-x-full transition-transform duration-300 ease-out flex flex-col shadow-2xl">
+        <div class="px-6 py-5 border-b border-slate-200 bg-slate-50 flex items-center justify-between">
             <div>
-                <h3 class="font-display font-bold text-2xl uppercase tracking-wide text-white">Your Order</h3>
-                <p id="cart-subtitle" class="text-xs text-neon-400 font-semibold">0 items added</p>
+                <h3 class="font-display font-bold text-2xl uppercase tracking-wide text-slate-900">Your Order</h3>
+                <p id="cart-subtitle" class="text-xs text-emerald-600 font-semibold">0 items added</p>
             </div>
             <button onclick="toggleCart(false)"
-                class="w-9 h-9 rounded-full bg-obsidian-800 hover:bg-obsidian-700 text-slate-200 flex items-center justify-center transition">
+                class="w-9 h-9 rounded-full bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 flex items-center justify-center transition">
                 <i data-lucide="x" class="w-5 h-5"></i>
             </button>
         </div>
 
         <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
 
-        <div class="p-5 border-t border-white/10 bg-obsidian-950/90 space-y-4">
-            <!-- Delivery Location Input -->
+        <div class="p-5 border-t border-slate-200 bg-slate-50 space-y-3.5">
+            <div
+                class="rounded-xl bg-amber-50 border border-amber-200 px-3 py-2 text-[11px] text-slate-700 space-y-0.5 leading-snug">
+                <p><strong class="text-emerald-700">Morning Breakfast:</strong> Order by 9:00 PM the previous night.</p>
+                <p><strong class="text-orange-700">Evening Post-Workout:</strong> Order by 1:00 PM.</p>
+            </div>
+
+            <div class="space-y-1.5">
+                <label for="customer-name"
+                    class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                    <i data-lucide="user" class="w-3.5 h-3.5 text-amber-600"></i> Your Name
+                </label>
+                <input id="customer-name" type="text" placeholder="Enter your name..."
+                    class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 transition">
+            </div>
+
             <div class="space-y-2">
                 <div class="flex items-center justify-between">
                     <label for="delivery-location"
-                        class="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5">
-                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-neon-400"></i>
-                        Delivery Location
+                        class="text-xs font-bold uppercase tracking-wider text-slate-700 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-emerald-600"></i> Delivery Address
+                        (Auto-Checked)
                     </label>
                     <button type="button" id="gps-btn" onclick="detectLocation()"
-                        class="inline-flex items-center gap-1 text-[11px] font-bold text-gold-400 hover:text-gold-300 transition">
-                        <i data-lucide="locate-fixed" class="w-3.5 h-3.5"></i>
-                        <span>Use GPS</span>
+                        class="inline-flex items-center gap-1 text-[11px] font-bold text-amber-600 hover:text-amber-700 transition">
+                        <i data-lucide="locate-fixed" class="w-3.5 h-3.5"></i> <span>Use GPS</span>
                     </button>
                 </div>
-                <textarea id="delivery-location" rows="2"
-                    placeholder="Enter your gym / home address or tap 'Use GPS'..."
-                    class="w-full rounded-xl bg-obsidian-900 border border-neon-400/25 focus:border-neon-400 focus:outline-none px-3 py-2 text-xs sm:text-sm text-white placeholder:text-slate-500 resize-none transition"></textarea>
+                <textarea id="delivery-location" rows="2" oninput="scheduleAddressAutoCheck()"
+                    placeholder="Type area in Ahmedabad (e.g. Vejalpur, Prahlad Nagar, Satellite) or tap GPS..."
+                    class="w-full rounded-xl bg-white border border-slate-300 focus:border-emerald-500 focus:outline-none px-3 py-2 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 resize-none transition"></textarea>
+
+                <div id="address-check-status"
+                    class="flex items-center justify-between gap-2 text-[11px] px-2.5 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold">
+                    <span id="address-status-text">Origin: Jivrajpark • Free up to 3 km</span>
+                    <span id="address-source-badge"
+                        class="text-[10px] uppercase tracking-wider font-extrabold text-emerald-700">Auto</span>
+                </div>
+
+                <!-- Fallback Distance Selector -->
+                <!-- <div class="flex items-center justify-between gap-2">
+                    <label for="distance-zone" class="text-[11px] font-semibold text-slate-600">Override
+                        distance:</label>
+                    <select id="distance-zone" onchange="onDistanceZoneChange()"
+                        class="rounded-lg bg-white border border-slate-300 px-2.5 py-1 text-xs font-semibold text-slate-800 focus:border-emerald-500 focus:outline-none">
+                        <option value="0">Within 3 km (Free)</option>
+                        <option value="4">4 km (+₹10)</option>
+                        <option value="5">5 km (+₹20)</option>
+                        <option value="6">6 km (+₹30)</option>
+                        <option value="7">7 km (+₹40)</option>
+                        <option value="8">8 km (+₹50)</option>
+                        <option value="10">10 km (+₹70)</option>
+                        <option value="12">12 km (+₹90)</option>
+                    </select>
+                </div> -->
             </div>
 
-            <div class="flex items-center justify-between">
-                <span class="text-sm font-semibold text-slate-300">Subtotal</span>
-                <span id="cart-total-price" class="font-display font-bold text-3xl text-gold-400">₹0</span>
+            <!-- Price Breakdown -->
+            <div class="space-y-1.5 pt-1 text-sm">
+                <div class="flex items-center justify-between text-slate-600">
+                    <span>Subtotal</span>
+                    <span id="cart-subtotal-price" class="font-bold text-slate-900">₹0</span>
+                </div>
+                <div class="flex items-center justify-between text-slate-600">
+                    <span id="delivery-label">Delivery Charge (≤ 3 km)</span>
+                    <span id="cart-delivery-price" class="font-bold text-emerald-600">FREE</span>
+                </div>
+                <div class="flex items-center justify-between pt-2 border-t border-slate-200">
+                    <span class="text-sm font-bold text-slate-800">Grand Total</span>
+                    <span id="cart-total-price" class="font-display font-bold text-3xl text-emerald-700">₹0</span>
+                </div>
             </div>
+
             <button onclick="sendWhatsAppOrder()"
-                class="w-full py-4 rounded-2xl bg-gradient-to-r from-neon-500 to-neon-400 hover:brightness-110 active:scale-[0.98] transition text-obsidian-950 font-display font-bold text-lg uppercase tracking-wider shadow-lg shadow-neon-500/25 flex items-center justify-center gap-2">
+                class="w-full py-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-emerald-500 hover:brightness-110 active:scale-[0.98] transition text-white font-display font-bold text-lg uppercase tracking-wider shadow-lg shadow-emerald-600/25 flex items-center justify-center gap-2">
                 <i data-lucide="message-circle" class="w-5 h-5 stroke-[2.5]"></i>
                 <span>Send Order via WhatsApp</span>
             </button>
-            <p class="text-center text-[11px] text-slate-400">Opens WhatsApp to <strong class="text-white">+91
-                    79842 74657</strong></p>
+            <p class="text-center text-[11px] text-slate-500">Opens WhatsApp to <strong class="text-slate-800">+91 79842
+                    74657</strong></p>
         </div>
     </aside>
 
     <!-- Toast Notification -->
     <div id="toast"
-        class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-obsidian-950 border border-neon-400 text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-2 whitespace-nowrap">
-        <i data-lucide="check-circle-2" class="w-4 h-4 text-neon-400"></i>
+        class="hidden fixed top-24 left-1/2 -translate-x-1/2 z-50 px-5 py-2.5 rounded-full bg-slate-900 border border-emerald-400 text-white text-xs sm:text-sm font-bold shadow-2xl flex items-center gap-2 whitespace-nowrap">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
         <span id="toast-msg">Notification</span>
     </div>
 
     <script>
-        // Exact K&F Menu Items & Prices
+        // Delivery Pricing Rules (Jivrajpark Metro Station reference)
+        const DELIVERY_CONFIG = {
+            origin: { lat: 23.00551, lng: 72.53357 }, // Jivrajpark, Ahmedabad 380051
+            freeRadiusKm: 3,
+            ratePerExtraKm: 10 // ₹10 per km after 3 km
+        };
+
+        // Fast offline fallback for common Ahmedabad localities
+        const AHMEDABAD_LOCALITIES = {
+            'jivrajpark': { lat: 23.0055, lng: 72.5336 },
+            'jivraj park': { lat: 23.0055, lng: 72.5336 },
+            'vejalpur': { lat: 22.9965, lng: 72.5236 },
+            'vasna': { lat: 22.9985, lng: 72.5485 },
+            'prahlad nagar': { lat: 23.0126, lng: 72.5076 },
+            'satellite': { lat: 23.0303, lng: 72.5178 },
+            'bodakdev': { lat: 23.0402, lng: 72.5105 },
+            'navrangpura': { lat: 23.0365, lng: 72.5611 },
+            'paldi': { lat: 23.0117, lng: 72.5614 },
+            'bopal': { lat: 23.0338, lng: 72.4638 },
+            'south bopal': { lat: 23.0067, lng: 72.4733 },
+            'thaltej': { lat: 23.0537, lng: 72.5075 },
+            'sg highway': { lat: 23.0450, lng: 72.5050 },
+            'maninagar': { lat: 22.9962, lng: 72.6012 },
+            'gandhinagar': { lat: 23.2156, lng: 72.6369 }
+        };
+
         const menuData = [
-            // Section 1: Pre & Post-Workout Sprouts
             { id: 's1', category: 'sprouts', name: 'Moong Sprouts', weight: '200g', benefit: 'Light & High Fiber', price: 60, emoji: '🟢' },
             { id: 's2', category: 'sprouts', name: 'Kala Chana', weight: '200g', benefit: 'Iron & Muscle Stamina', price: 60, emoji: '🟤' },
             { id: 's3', category: 'sprouts', name: 'Mixed Sprouts', weight: '250g', benefit: 'Muscle Recovery', price: 70, emoji: '🥣' },
             { id: 's4', category: 'sprouts', name: 'Sprouts Masala Chaat', weight: '250g', benefit: 'Tasty & High Protein', price: 80, emoji: '🥗' },
             { id: 's5', category: 'sprouts', name: 'Protein Sprouts Salad', weight: '300g', benefit: '50g Paneer + Veggies', price: 90, emoji: '🥙' },
 
-            // Section 2: Natural Energy Fruits
             { id: 'f1', category: 'fruits', name: 'Banana Bowl', weight: '150g', benefit: 'Instant Energy', price: 30, emoji: '🍌' },
             { id: 'f2', category: 'fruits', name: 'Apple Bowl', weight: '200g', benefit: 'High Endurance', price: 50, emoji: '🍎' },
             { id: 'f3', category: 'fruits', name: 'Papaya Bowl', weight: '200g', benefit: 'Digestion & Fiber', price: 40, emoji: '🥭' },
@@ -646,7 +745,6 @@
             { id: 'f5', category: 'fruits', name: 'Pomegranate Bowl', weight: '200g', benefit: 'Blood Flow Boost', price: 75, emoji: '🍒' },
             { id: 'f6', category: 'fruits', name: 'Fruit Bowl Mix', weight: '300g', benefit: 'Multi-Vitamin Fuel', price: 90, emoji: '🍊' },
 
-            // Section 3: Gym Special Mix Combos & Fitness Boxes
             { id: 'c1', category: 'combos', name: 'Sprouts & Fruit Power Bowl', weight: '350g', benefit: 'High Protein + Carbs', price: 100, emoji: '⚡', ribbon: 'POPULAR' },
             { id: 'c2', category: 'combos', name: 'Chana Fruit Chaat', weight: '300g', benefit: 'Pre-Workout Fuel', price: 90, emoji: '🔥', ribbon: 'ENERGY BOOST' },
             { id: 'c3', category: 'combos', name: '4-Compartment Fitness Combo Box', weight: '425g', benefit: 'Ultimate Gym Meal', price: 120, emoji: '🍱', ribbon: 'BEST VALUE' },
@@ -661,6 +759,131 @@
         let currentFilter = 'all';
         let cart = {};
         let gpsMapLink = '';
+        let detectedDistanceKm = null;
+        let addressCheckTimer = null;
+        let lastCheckedQuery = '';
+
+        function haversineKm(lat1, lon1, lat2, lon2) {
+            const R = 6371;
+            const dLat = (lat2 - lat1) * Math.PI / 180;
+            const dLon = (lon2 - lon1) * Math.PI / 180;
+            const a =
+                Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+                Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                Math.sin(dLon / 2) * Math.sin(dLon / 2);
+            return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+        }
+
+        function setAddressStatus(text, badge, tone = 'ok') {
+            const box = document.getElementById('address-check-status');
+            const statusText = document.getElementById('address-status-text');
+            const badgeEl = document.getElementById('address-source-badge');
+            statusText.textContent = text;
+            badgeEl.textContent = badge;
+            box.className = tone === 'charge'
+                ? 'flex items-center justify-between gap-2 text-[11px] px-2.5 py-1.5 rounded-lg bg-orange-50 border border-orange-200 text-orange-800 font-semibold'
+                : 'flex items-center justify-between gap-2 text-[11px] px-2.5 py-1.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 font-semibold';
+        }
+
+        function scheduleAddressAutoCheck() {
+            clearTimeout(addressCheckTimer);
+            const raw = document.getElementById('delivery-location').value.trim();
+            if (raw.length < 4) {
+                detectedDistanceKm = null;
+                gpsMapLink = '';
+                setAddressStatus('Origin: Jivrajpark • Free up to 3 km', 'Auto', 'ok');
+                updateCartUI();
+                return;
+            }
+            setAddressStatus('Checking address distance...', 'Lookup', 'ok');
+            addressCheckTimer = setTimeout(() => autoCheckDeliveryAddress(raw), 650);
+        }
+
+        async function autoCheckDeliveryAddress(rawAddress) {
+            const normalized = rawAddress.toLowerCase();
+
+            // 1. Check local Ahmedabad fallback first
+            const matchedKey = Object.keys(AHMEDABAD_LOCALITIES).find(k => normalized.includes(k));
+            if (matchedKey && rawAddress.length < 28) {
+                const coords = AHMEDABAD_LOCALITIES[matchedKey];
+                detectedDistanceKm = haversineKm(DELIVERY_CONFIG.origin.lat, DELIVERY_CONFIG.origin.lng, coords.lat, coords.lng);
+                gpsMapLink = `https://www.google.com/maps?q=${coords.lat},${coords.lng}`;
+                const calc = getDeliveryCalculation(100);
+                setAddressStatus(
+                    `Matched ${matchedKey} (${detectedDistanceKm.toFixed(1)} km) • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
+                    'Area',
+                    calc.isFree ? 'ok' : 'charge'
+                );
+                updateCartUI();
+                return;
+            }
+
+            // 2. Query OpenStreetMap Nominatim for full address
+            const query = normalized.includes('ahmedabad') ? rawAddress : `${rawAddress}, Ahmedabad, Gujarat`;
+            if (query === lastCheckedQuery) return;
+            lastCheckedQuery = query;
+
+            try {
+                const res = await fetch(`https://nominatim.openstreetmap.org/search?format=json&limit=1&q=${encodeURIComponent(query)}`, {
+                    headers: { 'Accept': 'application/json' }
+                });
+                const results = await res.json();
+                if (Array.isArray(results) && results.length > 0) {
+                    const lat = parseFloat(results[0].lat);
+                    const lon = parseFloat(results[0].lon);
+                    detectedDistanceKm = haversineKm(DELIVERY_CONFIG.origin.lat, DELIVERY_CONFIG.origin.lng, lat, lon);
+                    gpsMapLink = `https://www.google.com/maps?q=${lat.toFixed(6)},${lon.toFixed(6)}`;
+                    const calc = getDeliveryCalculation(100);
+                    setAddressStatus(
+                        `Auto-checked: ${detectedDistanceKm.toFixed(1)} km • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
+                        'Map',
+                        calc.isFree ? 'ok' : 'charge'
+                    );
+                    updateCartUI();
+                    return;
+                }
+            } catch (_) {
+                // Fall through to offline locality match
+            }
+
+            if (matchedKey) {
+                const coords = AHMEDABAD_LOCALITIES[matchedKey];
+                detectedDistanceKm = haversineKm(DELIVERY_CONFIG.origin.lat, DELIVERY_CONFIG.origin.lng, coords.lat, coords.lng);
+                gpsMapLink = `https://www.google.com/maps?q=${coords.lat},${coords.lng}`;
+                const calc = getDeliveryCalculation(100);
+                setAddressStatus(
+                    `Matched ${matchedKey} (${detectedDistanceKm.toFixed(1)} km) • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
+                    'Area',
+                    calc.isFree ? 'ok' : 'charge'
+                );
+            } else {
+                detectedDistanceKm = null;
+                setAddressStatus('Address not found — using override selector', 'Manual', 'ok');
+            }
+            updateCartUI();
+        }
+
+        function getDeliveryCalculation(subtotal) {
+            if (subtotal <= 0) return { distanceKm: 0, charge: 0, isFree: true };
+            const manualKm = Number(document.getElementById('distance-zone')?.value || 0);
+            const distanceKm = detectedDistanceKm !== null ? detectedDistanceKm : manualKm;
+            const extraKm = Math.max(0, Math.ceil(distanceKm) - DELIVERY_CONFIG.freeRadiusKm);
+            const charge = extraKm * DELIVERY_CONFIG.ratePerExtraKm;
+            return { distanceKm, charge, isFree: charge === 0 };
+        }
+
+        function onDistanceZoneChange() {
+            detectedDistanceKm = null;
+            const manualKm = Number(document.getElementById('distance-zone').value || 0);
+            const extraKm = Math.max(0, Math.ceil(manualKm) - DELIVERY_CONFIG.freeRadiusKm);
+            const charge = extraKm * DELIVERY_CONFIG.ratePerExtraKm;
+            setAddressStatus(
+                manualKm === 0 ? 'Origin: Jivrajpark • Free up to 3 km' : `Manual override: ${manualKm} km • ₹${charge}`,
+                'Manual',
+                charge === 0 ? 'ok' : 'charge'
+            );
+            updateCartUI();
+        }
 
         function renderMenu() {
             const container = document.getElementById('menu-container');
@@ -672,19 +895,19 @@
                 const isCombo = catKey === 'combos';
 
                 const headerAccent = meta.color === 'citrus'
-                    ? 'text-citrus-400 border-citrus-500/30 bg-citrus-500/10'
+                    ? 'text-orange-700 border-orange-200 bg-orange-50'
                     : meta.color === 'gold'
-                        ? 'text-gold-400 border-gold-400/30 bg-gold-500/10'
-                        : 'text-neon-400 border-neon-400/30 bg-neon-500/10';
+                        ? 'text-amber-700 border-amber-200 bg-amber-50'
+                        : 'text-emerald-700 border-emerald-200 bg-emerald-50';
 
                 return `
                     <div id="${catKey}" class="space-y-6">
-                        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-white/10">
+                        <div class="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-200">
                             <div class="flex items-center gap-3">
                                 <div class="w-10 h-10 rounded-xl border flex items-center justify-center ${headerAccent}">
                                     <i data-lucide="${meta.icon}" class="w-5 h-5"></i>
                                 </div>
-                                <h3 class="font-display font-bold text-2xl sm:text-3xl uppercase tracking-wide text-white">${meta.title}</h3>
+                                <h3 class="font-display font-bold text-2xl sm:text-3xl uppercase tracking-wide text-slate-900">${meta.title}</h3>
                             </div>
                             <span class="px-3.5 py-1 rounded-full border text-xs font-bold uppercase tracking-widest ${headerAccent}">${meta.tag}</span>
                         </div>
@@ -702,59 +925,35 @@
 
         function cardTemplate(item, isCombo) {
             const qty = cart[item.id] || 0;
-            const ringColor = item.category === 'fruits'
-                ? 'border-citrus-500/40 shadow-[0_0_25px_rgba(249,115,22,0.18)]'
-                : item.category === 'combos'
-                    ? 'border-gold-400/50 shadow-[0_0_30px_rgba(250,204,21,0.22)]'
-                    : 'border-neon-400/40 shadow-[0_0_25px_rgba(34,197,94,0.18)]';
-
-            const priceColor = item.category === 'fruits'
-                ? 'bg-citrus-500 text-obsidian-950'
-                : item.category === 'combos'
-                    ? 'bg-gradient-to-r from-gold-400 to-citrus-500 text-obsidian-950'
-                    : 'bg-neon-400 text-obsidian-950';
-
-            const hoverBorder = item.category === 'fruits'
-                ? 'hover:border-citrus-400/70'
-                : item.category === 'combos'
-                    ? 'hover:border-gold-400/90'
-                    : 'hover:border-neon-400/70';
+            const ringColor = item.category === 'fruits' ? 'border-orange-200 shadow-sm' : item.category === 'combos' ? 'border-amber-300 shadow-sm' : 'border-emerald-200 shadow-sm';
+            const priceColor = item.category === 'fruits' ? 'bg-orange-500 text-white' : item.category === 'combos' ? 'bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950' : 'bg-emerald-600 text-white';
+            const hoverBorder = item.category === 'fruits' ? 'hover:border-orange-400' : item.category === 'combos' ? 'hover:border-amber-500' : 'hover:border-emerald-500';
 
             const actionControl = qty === 0
-                ? `<button onclick="addToCart('${item.id}')" class="w-full py-2.5 px-4 rounded-xl bg-obsidian-950/90 hover:bg-neon-400 border border-neon-400/40 text-neon-400 hover:text-obsidian-950 font-bold text-sm uppercase tracking-wider active:scale-95 transition flex items-center justify-center gap-1.5">
+                ? `<button onclick="addToCart('${item.id}')" class="w-full py-2.5 px-4 rounded-xl bg-emerald-50 hover:bg-emerald-600 border border-emerald-300 text-emerald-700 hover:text-white font-bold text-sm uppercase tracking-wider active:scale-95 transition flex items-center justify-center gap-1.5">
                         <i data-lucide="plus" class="w-4 h-4 stroke-[3]"></i> Add
                    </button>`
-                : `<div class="w-full flex items-center justify-between bg-obsidian-950 rounded-xl p-1 border border-gold-400/50">
-                        <button onclick="changeQty('${item.id}', -1)" class="w-9 h-8 rounded-lg bg-obsidian-800 hover:bg-citrus-500 hover:text-obsidian-950 text-white font-black transition flex items-center justify-center">-</button>
-                        <span class="font-display font-bold text-base text-gold-400">${qty} in cart</span>
-                        <button onclick="changeQty('${item.id}', 1)" class="w-9 h-8 rounded-lg bg-obsidian-800 hover:bg-neon-400 hover:text-obsidian-950 text-white font-black transition flex items-center justify-center">+</button>
+                : `<div class="w-full flex items-center justify-between bg-slate-100 rounded-xl p-1 border border-amber-400">
+                        <button onclick="changeQty('${item.id}', -1)" class="w-9 h-8 rounded-lg bg-white hover:bg-orange-500 hover:text-white text-slate-800 font-black transition flex items-center justify-center shadow-sm">-</button>
+                        <span class="font-display font-bold text-base text-slate-900">${qty} in cart</span>
+                        <button onclick="changeQty('${item.id}', 1)" class="w-9 h-8 rounded-lg bg-white hover:bg-emerald-600 hover:text-white text-slate-800 font-black transition flex items-center justify-center shadow-sm">+</button>
                    </div>`;
 
             return `
-                <article class="tilt-card relative rounded-3xl glass ${isCombo ? 'p-6 border-gold-400/30' : 'p-5'} ${hoverBorder} flex flex-col justify-between overflow-hidden group">
+                <article class="tilt-card relative rounded-3xl glass ${isCombo ? 'p-6 border-amber-300' : 'p-5'} ${hoverBorder} flex flex-col justify-between overflow-hidden group">
                     <div class="tilt-glare"></div>
-
-                    ${item.ribbon ? `<span class="absolute top-4 -right-9 rotate-45 bg-gradient-to-r from-gold-400 to-citrus-500 text-obsidian-950 font-display font-bold text-[11px] uppercase tracking-widest px-10 py-1 shadow-lg">${item.ribbon}</span>` : ''}
-
+                    ${item.ribbon ? `<span class="absolute top-4 -right-9 rotate-45 bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 font-display font-bold text-[11px] uppercase tracking-widest px-10 py-1 shadow">${item.ribbon}</span>` : ''}
                     <div class="tilt-inner flex items-start justify-between gap-3 mb-5">
-                        <div class="${isCombo ? 'w-16 h-16 text-4xl' : 'w-14 h-14 text-3xl'} rounded-full bg-obsidian-950/90 border ${ringColor} flex items-center justify-center group-hover:scale-110 transition-transform">
-                            ${item.emoji}
-                        </div>
-                        <span class="px-3.5 py-1.5 rounded-xl font-display font-bold text-xl tracking-wide shadow-md ${priceColor}">
-                            ₹${item.price}
-                        </span>
+                        <div class="${isCombo ? 'w-16 h-16 text-4xl' : 'w-14 h-14 text-3xl'} rounded-full bg-slate-50 border ${ringColor} flex items-center justify-center group-hover:scale-110 transition-transform">${item.emoji}</div>
+                        <span class="px-3.5 py-1.5 rounded-xl font-display font-bold text-xl tracking-wide shadow-sm ${priceColor}">₹${item.price}</span>
                     </div>
-
                     <div class="tilt-inner space-y-2 mb-6">
-                        <h4 class="font-display font-bold ${isCombo ? 'text-2xl' : 'text-xl'} text-white tracking-wide leading-tight group-hover:text-gold-400 transition">
-                            ${item.name}
-                        </h4>
+                        <h4 class="font-display font-bold ${isCombo ? 'text-2xl' : 'text-xl'} text-slate-900 tracking-wide leading-tight group-hover:text-emerald-700 transition">${item.name}</h4>
                         <div class="flex flex-wrap items-center gap-2 text-xs font-semibold">
-                            <span class="px-2.5 py-1 rounded-full bg-obsidian-950/80 border border-white/10 text-gold-400">${item.weight}</span>
-                            <span class="px-2.5 py-1 rounded-full bg-obsidian-950/80 border border-white/10 text-slate-300">${item.benefit}</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-amber-700">${item.weight}</span>
+                            <span class="px-2.5 py-1 rounded-full bg-slate-100 border border-slate-200 text-slate-600">${item.benefit}</span>
                         </div>
                     </div>
-
                     <div class="tilt-inner">${actionControl}</div>
                 </article>
             `;
@@ -762,9 +961,7 @@
 
         function setFilter(cat) {
             currentFilter = cat;
-            document.querySelectorAll('.filter-pill').forEach(btn => {
-                btn.classList.toggle('active', btn.dataset.tab === cat);
-            });
+            document.querySelectorAll('.filter-pill').forEach(btn => btn.classList.toggle('active', btn.dataset.tab === cat));
             renderMenu();
         }
 
@@ -775,14 +972,10 @@
                     const rect = card.getBoundingClientRect();
                     const x = e.clientX - rect.left;
                     const y = e.clientY - rect.top;
-                    const cx = rect.width / 2;
-                    const cy = rect.height / 2;
-                    const rx = ((y - cy) / cy) * -9;
-                    const ry = ((x - cx) / cx) * 9;
+                    const rx = ((y - rect.height / 2) / (rect.height / 2)) * -9;
+                    const ry = ((x - rect.width / 2) / (rect.width / 2)) * 9;
                     card.style.transform = `perspective(1000px) rotateX(${rx}deg) rotateY(${ry}deg) scale3d(1.02, 1.02, 1.02)`;
-                    if (glare) {
-                        glare.style.background = `radial-gradient(circle at ${(x / rect.width) * 100}% ${(y / rect.height) * 100}%, rgba(250, 204, 21, 0.2), transparent 60%)`;
-                    }
+                    if (glare) glare.style.background = `radial-gradient(circle at ${(x / rect.width) * 100}% ${(y / rect.height) * 100}%, rgba(250, 204, 21, 0.22), transparent 60%)`;
                 });
                 card.addEventListener('mouseleave', () => {
                     card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1,1,1)';
@@ -815,22 +1008,39 @@
         function updateCartUI() {
             const keys = Object.keys(cart);
             const totalItems = Object.values(cart).reduce((a, b) => a + b, 0);
-            let totalPrice = 0;
+            let subtotal = 0;
 
             keys.forEach(id => {
                 const item = menuData.find(i => i.id === id);
-                totalPrice += item.price * cart[id];
+                subtotal += item.price * cart[id];
             });
+
+            const delivery = getDeliveryCalculation(subtotal);
+            const grandTotal = subtotal + delivery.charge;
 
             document.getElementById('nav-cart-count').textContent = totalItems;
             document.getElementById('cart-subtitle').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'} added`;
-            document.getElementById('cart-total-price').textContent = `₹${totalPrice}`;
+            document.getElementById('cart-subtotal-price').textContent = `₹${subtotal}`;
+
+            const deliveryEl = document.getElementById('cart-delivery-price');
+            const labelEl = document.getElementById('delivery-label');
+            if (delivery.isFree) {
+                deliveryEl.textContent = 'FREE';
+                deliveryEl.className = 'font-bold text-emerald-600';
+                labelEl.textContent = delivery.distanceKm > 0 ? `Delivery Charge (${delivery.distanceKm.toFixed(1)} km)` : 'Delivery Charge (≤ 3 km)';
+            } else {
+                deliveryEl.textContent = `₹${delivery.charge}`;
+                deliveryEl.className = 'font-bold text-orange-600';
+                labelEl.textContent = `Delivery Charge (${delivery.distanceKm.toFixed(1)} km)`;
+            }
+
+            document.getElementById('cart-total-price').textContent = `₹${grandTotal}`;
 
             const bar = document.getElementById('floating-cart-bar');
             if (totalItems > 0) {
                 bar.classList.remove('hidden');
                 document.getElementById('bar-item-count').textContent = `${totalItems} item${totalItems === 1 ? '' : 's'}`;
-                document.getElementById('bar-subtotal').textContent = `₹${totalPrice}`;
+                document.getElementById('bar-subtotal').textContent = `₹${grandTotal}`;
             } else {
                 bar.classList.add('hidden');
             }
@@ -839,9 +1049,9 @@
             if (keys.length === 0) {
                 container.innerHTML = `
                     <div class="h-full flex flex-col items-center justify-center text-center py-16">
-                        <i data-lucide="shopping-bag" class="w-12 h-12 text-slate-600 mb-3"></i>
-                        <p class="font-display font-bold text-xl text-white">Cart is Empty</p>
-                        <p class="text-xs text-slate-400 mt-1">Add fresh sprouts, fruits, or gym combos!</p>
+                        <i data-lucide="shopping-bag" class="w-12 h-12 text-slate-300 mb-3"></i>
+                        <p class="font-display font-bold text-xl text-slate-900">Cart is Empty</p>
+                        <p class="text-xs text-slate-500 mt-1">Add fresh sprouts, fruits, or gym combos!</p>
                     </div>
                 `;
                 lucide.createIcons();
@@ -853,19 +1063,19 @@
                 const qty = cart[id];
                 const sub = item.price * qty;
                 return `
-                    <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-obsidian-950/80 border border-white/10">
+                    <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
                         <div class="flex items-center gap-3 min-w-0">
-                            <span class="w-11 h-11 rounded-xl bg-obsidian-800 flex items-center justify-center text-2xl shrink-0">${item.emoji}</span>
+                            <span class="w-11 h-11 rounded-xl bg-white border border-slate-200 flex items-center justify-center text-2xl shrink-0">${item.emoji}</span>
                             <div class="min-w-0">
-                                <h4 class="font-bold text-sm text-white truncate">${item.name}</h4>
-                                <p class="text-xs text-gold-400 font-semibold">₹${item.price} × ${qty} = ₹${sub}</p>
+                                <h4 class="font-bold text-sm text-slate-900 truncate">${item.name}</h4>
+                                <p class="text-xs text-emerald-700 font-semibold">₹${item.price} × ${qty} = ₹${sub}</p>
                             </div>
                         </div>
                         <div class="flex items-center gap-1.5 shrink-0">
-                            <button onclick="changeQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-obsidian-800 hover:bg-citrus-500 hover:text-obsidian-950 text-white font-bold transition">-</button>
-                            <span class="w-5 text-center text-sm font-bold text-white">${qty}</span>
-                            <button onclick="changeQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-obsidian-800 hover:bg-neon-400 hover:text-obsidian-950 text-white font-bold transition">+</button>
-                            <button onclick="removeItem('${id}')" class="ml-1 w-7 h-7 rounded-lg bg-rose-500/15 hover:bg-rose-500 text-rose-400 hover:text-white transition flex items-center justify-center">
+                            <button onclick="changeQty('${id}', -1)" class="w-7 h-7 rounded-lg bg-white hover:bg-orange-500 hover:text-white border border-slate-200 text-slate-800 font-bold transition">-</button>
+                            <span class="w-5 text-center text-sm font-bold text-slate-900">${qty}</span>
+                            <button onclick="changeQty('${id}', 1)" class="w-7 h-7 rounded-lg bg-white hover:bg-emerald-600 hover:text-white border border-slate-200 text-slate-800 font-bold transition">+</button>
+                            <button onclick="removeItem('${id}')" class="ml-1 w-7 h-7 rounded-lg bg-rose-50 hover:bg-rose-500 text-rose-600 hover:text-white transition flex items-center justify-center">
                                 <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
                             </button>
                         </div>
@@ -895,20 +1105,28 @@
 
             navigator.geolocation.getCurrentPosition(
                 (pos) => {
-                    const lat = pos.coords.latitude.toFixed(6);
-                    const lng = pos.coords.longitude.toFixed(6);
-                    gpsMapLink = `https://www.google.com/maps?q=${lat},${lng}`;
+                    const lat = pos.coords.latitude;
+                    const lng = pos.coords.longitude;
+                    detectedDistanceKm = haversineKm(DELIVERY_CONFIG.origin.lat, DELIVERY_CONFIG.origin.lng, lat, lng);
+                    gpsMapLink = `https://www.google.com/maps?q=${lat.toFixed(6)},${lng.toFixed(6)}`;
 
                     if (!input.value.trim()) {
-                        input.value = `Live GPS Pin: ${lat}, ${lng}`;
+                        input.value = `Live GPS Pin (${detectedDistanceKm.toFixed(1)} km): ${lat.toFixed(6)}, ${lng.toFixed(6)}`;
                     }
-                    showToast('Location added!');
+                    const calc = getDeliveryCalculation(100);
+                    setAddressStatus(
+                        `GPS: ${detectedDistanceKm.toFixed(1)} km from Jivrajpark • ${calc.isFree ? 'FREE' : '₹' + calc.charge}`,
+                        'GPS',
+                        calc.isFree ? 'ok' : 'charge'
+                    );
+                    updateCartUI();
+                    showToast(detectedDistanceKm <= DELIVERY_CONFIG.freeRadiusKm ? 'Within 3 km — FREE delivery!' : `Distance ${detectedDistanceKm.toFixed(1)} km — delivery charge applied`);
                     btn.disabled = false;
                     btn.innerHTML = originalHTML;
                     lucide.createIcons();
                 },
                 () => {
-                    showToast('Could not get location. Type address manually.');
+                    showToast('Could not get GPS. Type address to auto-check.');
                     btn.disabled = false;
                     btn.innerHTML = originalHTML;
                     lucide.createIcons();
@@ -921,19 +1139,27 @@
             const keys = Object.keys(cart);
             if (!keys.length) { showToast('Add items to your cart first!'); return; }
 
+            const customerName = document.getElementById('customer-name').value.trim();
             const locationInput = document.getElementById('delivery-location').value.trim();
-            let msg = `Hello *K&F — Gym Special Diet Menu*! 💪\nHere is my order:\n\n`;
-            let total = 0;
+            let msg = `Hello *K&F — Gym Special Diet Menu*! 💪\n`;
+            if (customerName) msg += `*Name:* ${customerName}\n`;
+            msg += `Here is my order:\n\n`;
+            let subtotal = 0;
 
             keys.forEach(id => {
                 const item = menuData.find(i => i.id === id);
                 const qty = cart[id];
                 const sub = item.price * qty;
-                total += sub;
+                subtotal += sub;
                 msg += `• ${item.name} (${item.weight}) × ${qty} = ₹${sub}\n`;
             });
 
-            msg += `\n*Total Amount: ₹${total}*`;
+            const delivery = getDeliveryCalculation(subtotal);
+            const grandTotal = subtotal + delivery.charge;
+
+            msg += `\n*Subtotal:* ₹${subtotal}`;
+            msg += `\n*Delivery (${delivery.distanceKm > 0 ? delivery.distanceKm.toFixed(1) + ' km from Jivrajpark' : '≤ 3 km'}):* ${delivery.isFree ? 'FREE' : '₹' + delivery.charge}`;
+            msg += `\n*Total Amount: ₹${grandTotal}*`;
 
             if (locationInput || gpsMapLink) {
                 msg += `\n\n*Delivery Location:*`;
@@ -968,7 +1194,6 @@
             }, 2200);
         }
 
-        // Three.js Interactive 3D Particles
         function initThree() {
             const canvas = document.getElementById('bg-canvas');
             const scene = new THREE.Scene();
@@ -979,7 +1204,7 @@
             renderer.setSize(window.innerWidth, window.innerHeight);
             renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
 
-            const palette = [0x22c55e, 0x4ade80, 0xfacc15, 0xf97316];
+            const palette = [0x16a34a, 0x4ade80, 0xeab308, 0xf97316];
             const geos = [
                 new THREE.OctahedronGeometry(0.75, 0),
                 new THREE.TorusGeometry(0.55, 0.18, 8, 18),
@@ -988,10 +1213,10 @@
             ];
             const items = [];
 
-            for (let i = 0; i < 32; i++) {
+            for (let i = 0; i < 28; i++) {
                 const mesh = new THREE.Mesh(
                     geos[i % geos.length],
-                    new THREE.MeshBasicMaterial({ color: palette[i % palette.length], wireframe: true, transparent: true, opacity: 0.24 })
+                    new THREE.MeshBasicMaterial({ color: palette[i % palette.length], wireframe: true, transparent: true, opacity: 0.14 })
                 );
                 mesh.position.set((Math.random() - 0.5) * 56, (Math.random() - 0.5) * 44, (Math.random() - 0.5) * 28 - 4);
                 mesh.userData = {
